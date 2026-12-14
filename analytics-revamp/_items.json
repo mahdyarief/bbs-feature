@@ -1,0 +1,248 @@
+{
+  "1": [
+    {
+      "code": 2,
+      "name": "Student Performance Summary (By Subject)"
+    },
+    {
+      "code": 3,
+      "name": "Level Performance Summary VS 3-Years Average (By Subject)"
+    },
+    {
+      "code": 5,
+      "name": "Component Comparison"
+    },
+    {
+      "code": 7,
+      "name": "Component Average VS BBS Benchmark Last 3-Years (Percentile Quartiles)"
+    },
+    {
+      "code": 9,
+      "name": "Student Grade Summary P1 - P2 (By Subject)"
+    },
+    {
+      "code": 10,
+      "name": "Student Grade Summary P3 - P6 (By Subject)"
+    },
+    {
+      "code": 12,
+      "name": "Component Score Tracking 5-Years"
+    },
+    {
+      "code": 13,
+      "name": "Cohort Tracking (By Subject)"
+    },
+    {
+      "code": 18,
+      "name": "Student Performance Summary (By Weighted Average)"
+    },
+    {
+      "code": 19,
+      "name": "Level Performance Summary VS 3-Years Average (By Weighted Average)"
+    },
+    {
+      "code": 20,
+      "name": "Cohort Tracking (By Weighted Average)"
+    },
+    {
+      "code": 21,
+      "name": "Weighted Average VS BBS Benchmark Last 3-Years (Percentile Quartiles)"
+    },
+    {
+      "code": 22,
+      "name": "Weighted Score Tracking 5-Years"
+    },
+    {
+      "code": 23,
+      "name": "Weighted Comparison"
+    },
+    {
+      "code": 26,
+      "name": "Student Performance Summary (Lower Grade) - LO"
+    },
+    {
+      "code": 27,
+      "name": "Student Primary Awardees"
+    },
+    {
+      "code": 28,
+      "name": "E Badges Student Result"
+    },
+    {
+      "code": 41,
+      "name": "Progress Award"
+    }
+  ],
+  "2": [
+    {
+      "code": 2,
+      "name": "Student Performance Summary (By Subject)"
+    },
+    {
+      "code": 3,
+      "name": "Level Performance Summary VS 3-Years Average (By Subject)"
+    },
+    {
+      "code": 5,
+      "name": "Component Comparison"
+    },
+    {
+      "code": 7,
+      "name": "Component Average VS BBS Benchmark Last 3-Years (Percentile Quartiles)"
+    },
+    {
+      "code": 9,
+      "name": "Student Grade Summary P1 - P2 (By Subject)"
+    },
+    {
+      "code": 10,
+      "name": "Student Grade Summary P3 - P6 (By Subject)"
+    },
+    {
+      "code": 12,
+      "name": "Component Score Tracking 5-Years"
+    },
+    {
+      "code": 13,
+      "name": "Cohort Tracking (By Subject)"
+    },
+    {
+      "code": 18,
+      "name": "Student Performance Summary (By Weighted Average)"
+    },
+    {
+      "code": 19,
+      "name": "Level Performance Summary VS 3-Years Average (By Weighted Average)"
+    },
+    {
+      "code": 20,
+      "name": "Cohort Tracking (By Weighted Average)"
+    },
+    {
+      "code": 21,
+      "name": "Weighted Average Analysis (Percentile Quartiles)"
+    },
+    {
+      "code": 22,
+      "name": "Weighted Score Tracking 5-Years"
+    },
+    {
+      "code": 23,
+      "name": "Weighted Comparison"
+    },
+    {
+      "code": 26,
+      "name": "Student Performance Summary (Lower Grade) - LO"
+    },
+    {
+      "code": 27,
+      "name": "Student Primary Awardees"
+    },
+    {
+      "code": 28,
+      "name": "E Badges Student Result"
+    },
+    {
+      "code": 29,
+      "name": "Student Leaps"
+    },
+    {
+      "code": 32,
+      "name": "Co Curricular Activities Grade"
+    },
+    {
+      "code": 37,
+      "name": "Student Number"
+    },
+    {
+      "code": 40,
+      "name": "Grade Monitoring"
+    },
+    {
+      "code": 41,
+      "name": "Weighted Average Comparison"
+    },
+    {
+      "code": 42,
+      "name": "Student FTP Score"
+    }
+  ],
+  "3": [
+    {
+      "code": 2,
+      "name": "Student Performance Summary (By Subject)"
+    },
+    {
+      "code": 3,
+      "name": "Level Performance Summary VS 3-Years Average (By Subject)"
+    },
+    {
+      "code": 5,
+      "name": "Component Comparison"
+    },
+    {
+      "code": 7,
+      "name": "Component Average VS BBS Benchmark Last 3-Years (Percentile Quartiles)"
+    },
+    {
+      "code": 9,
+      "name": "Student Grade Summary P1 - P2 (By Subject)"
+    },
+    {
+      "code": 10,
+      "name": "Student Grade Summary P3 - P6 (By Subject)"
+    },
+    {
+      "code": 12,
+      "name": "Component Score Tracking 5-Years"
+    },
+    {
+      "code": 13,
+      "name": "Cohort Tracking (By Subject)"
+    },
+    {
+      "code": 18,
+      "name": "Student Performance Summary (By Weighted Average)"
+    },
+    {
+      "code": 19,
+      "name": "Level Performance Summary VS 3-Years Average (By Weighted Average)"
+    },
+    {
+      "code": 20,
+      "name": "Cohort Tracking (By Weighted Average)"
+    },
+    {
+      "code": 21,
+      "name": "Weighted Average Analysis (Percentile Quartiles)"
+    },
+    {
+      "code": 22,
+      "name": "Weighted Score Tracking 5-Years"
+    },
+    {
+      "code": 23,
+      "name": "Weighted Comparison"
+    },
+    {
+      "code": 26,
+      "name": "Student Performance Summary (Lower Grade) - LO"
+    },
+    {
+      "code": 27,
+      "name": "Student Primary Awardees"
+    },
+    {
+      "code": 28,
+      "name": "E Badges Student Result"
+    },
+    {
+      "code": 33,
+      "name": "Co Curricular Activities Grade"
+    },
+    {
+      "code": 40,
+      "name": "Grade Monitoring"
+    }
+  ]
+}

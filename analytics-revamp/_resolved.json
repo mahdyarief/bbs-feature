@@ -1,0 +1,900 @@
+{
+ "2": {
+  "name": "Student Performance Summary (By Subject)",
+  "tabs": [
+   "Level Summary",
+   "Class Summary",
+   "Student List"
+  ],
+  "n_cards": 7,
+  "source": "warehouse",
+  "dbs": [
+   "BBS Analytics"
+  ],
+  "tables": [
+   "aisb_grade_cat"
+  ],
+  "cards": [
+   {
+    "card": "Score by Student, Primary",
+    "tables": [
+     "aisb_grade_cat"
+    ],
+    "dbs": [
+     "BBS Analytics"
+    ]
+   },
+   {
+    "card": "Score by Classroom, Primary",
+    "tables": [],
+    "dbs": [
+     "BBS Analytics"
+    ]
+   },
+   {
+    "card": "Score by Level, Primary",
+    "tables": [],
+    "dbs": [
+     "BBS Analytics"
+    ]
+   },
+   {
+    "card": "Score by Classroom, Primary",
+    "tables": [],
+    "dbs": [
+     "BBS Analytics"
+    ]
+   },
+   {
+    "card": "Score by Level, Primary",
+    "tables": [],
+    "dbs": [
+     "BBS Analytics"
+    ]
+   },
+   {
+    "card": "Score by Level, Primary",
+    "tables": [],
+    "dbs": [
+     "BBS Analytics"
+    ]
+   },
+   {
+    "card": "Score by Classroom, Primary",
+    "tables": [],
+    "dbs": [
+     "BBS Analytics"
+    ]
+   }
+  ]
+ },
+ "3": {
+  "name": "Level Performance Summary VS 3-Years Average (By Subject)",
+  "tabs": [
+   "Level Summary"
+  ],
+  "n_cards": 2,
+  "source": "warehouse",
+  "dbs": [
+   "BBS Analytics"
+  ],
+  "tables": [
+   "aisb_grade_cat_level"
+  ],
+  "cards": [
+   {
+    "card": "Mark Distribution Last 3 Year",
+    "tables": [
+     "aisb_grade_cat_level"
+    ],
+    "dbs": [
+     "BBS Analytics"
+    ]
+   },
+   {
+    "card": "Mark Distribution Last 3 Year",
+    "tables": [
+     "aisb_grade_cat_level"
+    ],
+    "dbs": [
+     "BBS Analytics"
+    ]
+   }
+  ]
+ },
+ "5": {
+  "name": "Component Comparison",
+  "tabs": [],
+  "n_cards": 2,
+  "source": "warehouse",
+  "dbs": [
+   "BBS Analytics"
+  ],
+  "tables": [
+   "aisb_grad",
+   "aisb_grade_cat_level"
+  ],
+  "cards": [
+   {
+    "card": "Percentile Benchmark",
+    "tables": [
+     "aisb_grad",
+     "aisb_grade_cat_level"
+    ],
+    "dbs": [
+     "BBS Analytics"
+    ]
+   },
+   {
+    "card": "Percentile Benchmark",
+    "tables": [
+     "aisb_grad",
+     "aisb_grade_cat_level"
+    ],
+    "dbs": [
+     "BBS Analytics"
+    ]
+   }
+  ]
+ },
+ "7": {
+  "name": "Component Average VS BBS Benchmark Last 3-Years (Percentile Quartiles)",
+  "tabs": [],
+  "n_cards": 2,
+  "source": "warehouse",
+  "dbs": [
+   "BBS Analytics"
+  ],
+  "tables": [
+   "aisb_grad",
+   "aisb_grade_cat_level"
+  ],
+  "cards": [
+   {
+    "card": "Percentile Benchmark",
+    "tables": [
+     "aisb_grad",
+     "aisb_grade_cat_level"
+    ],
+    "dbs": [
+     "BBS Analytics"
+    ]
+   },
+   {
+    "card": "Component X Years Benchmark",
+    "tables": [
+     "aisb_grade_cat_level"
+    ],
+    "dbs": [
+     "BBS Analytics"
+    ]
+   }
+  ]
+ },
+ "9": {
+  "name": "LO Grade",
+  "tabs": [
+   "P1 - P2"
+  ],
+  "n_cards": 1,
+  "source": "prod",
+  "dbs": [
+   "BBS Prod"
+  ],
+  "tables": [
+   "view_lo_grade"
+  ],
+  "cards": [
+   {
+    "card": "LO Grade",
+    "tables": [
+     "view_lo_grade"
+    ],
+    "dbs": [
+     "BBS Prod"
+    ]
+   }
+  ]
+ },
+ "10": {
+  "name": "P3 - 6 Grade",
+  "tabs": [
+   "P1 - P2"
+  ],
+  "n_cards": 1,
+  "source": "prod",
+  "dbs": [
+   "BBS Prod"
+  ],
+  "tables": [
+   "view_p3_6_mark"
+  ],
+  "cards": [
+   {
+    "card": "P3-6 Grade",
+    "tables": [
+     "view_p3_6_mark"
+    ],
+    "dbs": [
+     "BBS Prod"
+    ]
+   }
+  ]
+ },
+ "12": {
+  "name": "Component Score Tracking 5-Years (Percentile Quartiles & Average)",
+  "tabs": [],
+  "n_cards": 1,
+  "source": "unknown",
+  "dbs": [
+   "BBS Analytics"
+  ],
+  "tables": [],
+  "cards": [
+   {
+    "card": "Component 5 Years Campus (Chart)",
+    "tables": [],
+    "dbs": [
+     "BBS Analytics"
+    ]
+   }
+  ]
+ },
+ "13": {
+  "name": "Cohort Tracking (By Subject)",
+  "tabs": [],
+  "n_cards": 5,
+  "source": "prod",
+  "dbs": [
+   "BBS Analytics"
+  ],
+  "tables": [
+   "level_input"
+  ],
+  "cards": [
+   {
+    "card": "Cohort Tracking - Subject",
+    "tables": [
+     "level_input"
+    ],
+    "dbs": [
+     "BBS Analytics"
+    ]
+   },
+   {
+    "card": "Cohort Tracking - Subject",
+    "tables": [
+     "level_input"
+    ],
+    "dbs": [
+     "BBS Analytics"
+    ]
+   },
+   {
+    "card": "Cohort Tracking - Subject",
+    "tables": [
+     "level_input"
+    ],
+    "dbs": [
+     "BBS Analytics"
+    ]
+   },
+   {
+    "card": "Cohort Tracking - Subject",
+    "tables": [
+     "level_input"
+    ],
+    "dbs": [
+     "BBS Analytics"
+    ]
+   },
+   {
+    "card": "Cohort Tracking - Chinese",
+    "tables": [
+     "level_input"
+    ],
+    "dbs": [
+     "BBS Analytics"
+    ]
+   }
+  ]
+ },
+ "18": {
+  "name": "Student Performance Summary (By Weighted Average)",
+  "tabs": [
+   "Level Summary",
+   "Class Summary",
+   "Student List",
+   "Score Tracking"
+  ],
+  "n_cards": 8,
+  "source": "warehouse",
+  "dbs": [
+   "BBS Analytics"
+  ],
+  "tables": [
+   "aisb_grade_cat_s",
+   "level_input"
+  ],
+  "cards": [
+   {
+    "card": "score_student_primary_weighted",
+    "tables": [
+     "aisb_grade_cat_s"
+    ],
+    "dbs": [
+     "BBS Analytics"
+    ]
+   },
+   {
+    "card": "cohort_tracking_weighted_student",
+    "tables": [
+     "level_input"
+    ],
+    "dbs": [
+     "BBS Analytics"
+    ]
+   },
+   {
+    "card": "score_classroom_primary_weighted",
+    "tables": [],
+    "dbs": [
+     "BBS Analytics"
+    ]
+   },
+   {
+    "card": "score_level_primary_weighted",
+    "tables": [],
+    "dbs": [
+     "BBS Analytics"
+    ]
+   },
+   {
+    "card": "score_level_primary_weighted",
+    "tables": [],
+    "dbs": [
+     "BBS Analytics"
+    ]
+   },
+   {
+    "card": "score_classroom_primary_weighted",
+    "tables": [],
+    "dbs": [
+     "BBS Analytics"
+    ]
+   },
+   {
+    "card": "score_level_primary_weighted",
+    "tables": [],
+    "dbs": [
+     "BBS Analytics"
+    ]
+   },
+   {
+    "card": "score_classroom_primary_weighted",
+    "tables": [],
+    "dbs": [
+     "BBS Analytics"
+    ]
+   }
+  ]
+ },
+ "19": {
+  "name": "Level Performance Summary VS 3-Years Average (By Weighted Average)",
+  "tabs": [
+   "Level Summary"
+  ],
+  "n_cards": 2,
+  "source": "warehouse",
+  "dbs": [
+   "BBS Analytics"
+  ],
+  "tables": [
+   "aisb_grade_cat_level"
+  ],
+  "cards": [
+   {
+    "card": "mark_dist_last_3_years_weighted",
+    "tables": [
+     "aisb_grade_cat_level"
+    ],
+    "dbs": [
+     "BBS Analytics"
+    ]
+   },
+   {
+    "card": "mark_dist_last_3_years_weighted",
+    "tables": [
+     "aisb_grade_cat_level"
+    ],
+    "dbs": [
+     "BBS Analytics"
+    ]
+   }
+  ]
+ },
+ "20": {
+  "name": "Cohort Tracking (By Weighted Average)",
+  "tabs": [],
+  "n_cards": 1,
+  "source": "prod",
+  "dbs": [
+   "BBS Analytics"
+  ],
+  "tables": [
+   "level_input"
+  ],
+  "cards": [
+   {
+    "card": "cohort_tracking_weighted",
+    "tables": [
+     "level_input"
+    ],
+    "dbs": [
+     "BBS Analytics"
+    ]
+   }
+  ]
+ },
+ "21": {
+  "name": "Weighted Average VS BBS Benchmark Last 3-Years (Percentile Quartiles)",
+  "tabs": [],
+  "n_cards": 2,
+  "source": "warehouse",
+  "dbs": [
+   "BBS Analytics"
+  ],
+  "tables": [
+   "aisb_gr",
+   "aisb_grade_cat_level_s"
+  ],
+  "cards": [
+   {
+    "card": "percentile_benchmark_weighted",
+    "tables": [
+     "aisb_gr",
+     "aisb_grade_cat_level_s"
+    ],
+    "dbs": [
+     "BBS Analytics"
+    ]
+   },
+   {
+    "card": "weighted_percentile_benchmark_xyears",
+    "tables": [
+     "aisb_grade_cat_level_s"
+    ],
+    "dbs": [
+     "BBS Analytics"
+    ]
+   }
+  ]
+ },
+ "22": {
+  "name": "Weighted Score Tracking 5-Years (Percentile Quartiles & Average)",
+  "tabs": [],
+  "n_cards": 1,
+  "source": "unknown",
+  "dbs": [
+   "BBS Analytics"
+  ],
+  "tables": [],
+  "cards": [
+   {
+    "card": "weighted_5_years_campus",
+    "tables": [],
+    "dbs": [
+     "BBS Analytics"
+    ]
+   }
+  ]
+ },
+ "23": {
+  "name": "Weighted Comparison",
+  "tabs": [],
+  "n_cards": 2,
+  "source": "warehouse",
+  "dbs": [
+   "BBS Analytics"
+  ],
+  "tables": [
+   "aisb_gr",
+   "aisb_grade_cat_level_s"
+  ],
+  "cards": [
+   {
+    "card": "percentile_benchmark_weighted",
+    "tables": [
+     "aisb_gr",
+     "aisb_grade_cat_level_s"
+    ],
+    "dbs": [
+     "BBS Analytics"
+    ]
+   },
+   {
+    "card": "percentile_benchmark_weighted",
+    "tables": [
+     "aisb_gr",
+     "aisb_grade_cat_level_s"
+    ],
+    "dbs": [
+     "BBS Analytics"
+    ]
+   }
+  ]
+ },
+ "26": {
+  "name": "Student Performance Summary (Lower Grade) - LO",
+  "tabs": [
+   "Level Summary",
+   "Class Summary",
+   "Student List"
+  ],
+  "n_cards": 8,
+  "source": "unknown",
+  "dbs": [
+   "BBS Prod"
+  ],
+  "tables": [],
+  "cards": [
+   {
+    "card": "Score by Student - LO",
+    "tables": [],
+    "dbs": [
+     "BBS Prod"
+    ]
+   },
+   {
+    "card": "Score by Classroom - LO",
+    "tables": [],
+    "dbs": [
+     "BBS Prod"
+    ]
+   },
+   {
+    "card": "Score by Level - LO",
+    "tables": [],
+    "dbs": [
+     "BBS Prod"
+    ]
+   },
+   {
+    "card": "Score by Classroom - LO",
+    "tables": [],
+    "dbs": [
+     "BBS Prod"
+    ]
+   },
+   {
+    "card": "Score by Level - LO",
+    "tables": [],
+    "dbs": [
+     "BBS Prod"
+    ]
+   },
+   {
+    "card": "Score by Level - LO - BAR",
+    "tables": [],
+    "dbs": [
+     "BBS Prod"
+    ]
+   },
+   {
+    "card": "Score by Classroom - LO",
+    "tables": [],
+    "dbs": [
+     "BBS Prod"
+    ]
+   },
+   {
+    "card": "Score by Level - LO",
+    "tables": [],
+    "dbs": [
+     "BBS Prod"
+    ]
+   }
+  ]
+ },
+ "27": {
+  "name": "Primary Awardees",
+  "tabs": [
+   "Student List",
+   "Upper Award Detail",
+   "Lower & Positive Award Detail",
+   "LO Score"
+  ],
+  "n_cards": 4,
+  "source": "prod",
+  "dbs": [
+   "BBS Prod"
+  ],
+  "tables": [
+   "view_primary_awardees"
+  ],
+  "cards": [
+   {
+    "card": "Primary Awadees",
+    "tables": [
+     "view_primary_awardees"
+    ],
+    "dbs": [
+     "BBS Prod"
+    ]
+   },
+   {
+    "card": "Q_Break_Down_LO_Award",
+    "tables": [],
+    "dbs": [
+     "BBS Prod"
+    ]
+   },
+   {
+    "card": "Q Upper Award Detail",
+    "tables": [],
+    "dbs": [
+     "BBS Prod"
+    ]
+   },
+   {
+    "card": "LO Raw Data - Question",
+    "tables": [],
+    "dbs": [
+     "BBS Prod"
+    ]
+   }
+  ]
+ },
+ "28": {
+  "name": "E Badges Student Result",
+  "tabs": [
+   "Summary",
+   "Raw"
+  ],
+  "n_cards": 2,
+  "source": "prod",
+  "dbs": [
+   "BBS Prod"
+  ],
+  "tables": [
+   "view_ebadge_summary"
+  ],
+  "cards": [
+   {
+    "card": "Ebadge Mark",
+    "tables": [
+     "view_ebadge_summary"
+    ],
+    "dbs": [
+     "BBS Prod"
+    ]
+   },
+   {
+    "card": "ebadges - Question",
+    "tables": [],
+    "dbs": [
+     "BBS Prod"
+    ]
+   }
+  ]
+ },
+ "29": {
+  "name": "Student Leaps",
+  "tabs": [],
+  "n_cards": 1,
+  "source": "unknown",
+  "dbs": [
+   "BBS Prod"
+  ],
+  "tables": [],
+  "cards": [
+   {
+    "card": "Leaps Mark - Data List",
+    "tables": [],
+    "dbs": [
+     "BBS Prod"
+    ]
+   }
+  ]
+ },
+ "33": {
+  "name": "CCA Grade",
+  "tabs": [
+   "Unmark Coordinator",
+   "CCA Grade"
+  ],
+  "n_cards": 2,
+  "source": "unknown",
+  "dbs": [
+   "BBS Prod"
+  ],
+  "tables": [],
+  "cards": [
+   {
+    "card": "CCA Mark - All:Q",
+    "tables": [],
+    "dbs": [
+     "BBS Prod"
+    ]
+   },
+   {
+    "card": "CCA Coordinator Unmark",
+    "tables": [],
+    "dbs": [
+     "BBS Prod"
+    ]
+   }
+  ]
+ },
+ "36": {
+  "name": "Number of Student Classroom",
+  "tabs": [],
+  "n_cards": 1,
+  "source": "unknown",
+  "dbs": [
+   "BBS Prod"
+  ],
+  "tables": [],
+  "cards": [
+   {
+    "card": "Number of Student Classroom, Count",
+    "tables": [],
+    "dbs": [
+     "BBS Prod"
+    ]
+   }
+  ]
+ },
+ "37": {
+  "name": "Student Summary",
+  "tabs": [],
+  "n_cards": 4,
+  "source": "unknown",
+  "dbs": [
+   "BBS Prod"
+  ],
+  "tables": [],
+  "cards": [
+   {
+    "card": "Student Active Current AY - BAR",
+    "tables": [],
+    "dbs": [
+     "BBS Prod"
+    ]
+   },
+   {
+    "card": "Student Active Current AY - TABLE PROGRAMME",
+    "tables": [],
+    "dbs": [
+     "BBS Prod"
+    ]
+   },
+   {
+    "card": "Student Active Current AY",
+    "tables": [],
+    "dbs": [
+     "BBS Prod"
+    ]
+   },
+   {
+    "card": "Student Active Primary",
+    "tables": [],
+    "dbs": [
+     "BBS Prod"
+    ]
+   }
+  ]
+ },
+ "40": {
+  "name": "Monitoring Grade",
+  "tabs": [],
+  "n_cards": 1,
+  "source": "unknown",
+  "dbs": [
+   "BBS Prod"
+  ],
+  "tables": [],
+  "cards": [
+   {
+    "card": "Grade Student (Q)",
+    "tables": [],
+    "dbs": [
+     "BBS Prod"
+    ]
+   }
+  ]
+ },
+ "41": {
+  "name": "Progress Award",
+  "tabs": [
+   "Level",
+   "Classroom"
+  ],
+  "n_cards": 2,
+  "source": "unknown",
+  "dbs": [
+   "BBS Analytics"
+  ],
+  "tables": [],
+  "cards": [
+   {
+    "card": "Progress Award Level Primary",
+    "tables": [],
+    "dbs": [
+     "BBS Analytics"
+    ]
+   },
+   {
+    "card": "Progress Award Classroom Primary",
+    "tables": [],
+    "dbs": [
+     "BBS Analytics"
+    ]
+   }
+  ]
+ },
+ "42": {
+  "name": "Student FTP Score",
+  "tabs": [
+   "Term Badges",
+   "Term Category",
+   "FTP Evaluation Raw",
+   "Final Result"
+  ],
+  "n_cards": 4,
+  "source": "unknown",
+  "dbs": [
+   "BBS Analytics"
+  ],
+  "tables": [],
+  "cards": [
+   {
+    "card": "Q_FTP_SCORE_1",
+    "tables": [],
+    "dbs": [
+     "BBS Analytics"
+    ]
+   },
+   {
+    "card": "Q_FTP_SCORE_2",
+    "tables": [],
+    "dbs": [
+     "BBS Analytics"
+    ]
+   },
+   {
+    "card": "Q_FTP_SCORE_3",
+    "tables": [],
+    "dbs": [
+     "BBS Analytics"
+    ]
+   },
+   {
+    "card": "Q_FTP_SCORE_EVAL",
+    "tables": [],
+    "dbs": [
+     "BBS Analytics"
+    ]
+   }
+  ]
+ },
+ "43": {
+  "name": "Breakdown LO Award",
+  "tabs": [],
+  "n_cards": 1,
+  "source": "unknown",
+  "dbs": [
+   "BBS Prod"
+  ],
+  "tables": [],
+  "cards": [
+   {
+    "card": "Q_Break_Down_LO_Award",
+    "tables": [],
+    "dbs": [
+     "BBS Prod"
+    ]
+   }
+  ]
+ }
+}
