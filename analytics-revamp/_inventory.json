@@ -1,0 +1,7133 @@
+{
+ "dashboards": {
+  "2": {
+   "name": "Student Performance Summary (By Subject)",
+   "tabs": [
+    "Level Summary",
+    "Class Summary",
+    "Student List"
+   ],
+   "params": [
+    "Academic Year",
+    "Component",
+    "Campus",
+    "Subject",
+    "Level",
+    "Min Score",
+    "Max Score",
+    "Classroom",
+    "Student"
+   ],
+   "cards": [
+    {
+     "card_id": 73,
+     "name": "Score by Student, Primary",
+     "db": "BBS Analytics",
+     "tables": [
+      "aisb_grade_cat"
+     ],
+     "native": true
+    },
+    {
+     "card_id": 74,
+     "name": "Score by Classroom, Primary",
+     "db": "BBS Analytics",
+     "tables": [],
+     "native": true
+    },
+    {
+     "card_id": 75,
+     "name": "Score by Level, Primary",
+     "db": "BBS Analytics",
+     "tables": [],
+     "native": true
+    },
+    {
+     "card_id": 74,
+     "name": "Score by Classroom, Primary",
+     "db": "BBS Analytics",
+     "tables": [],
+     "native": true
+    },
+    {
+     "card_id": 75,
+     "name": "Score by Level, Primary",
+     "db": "BBS Analytics",
+     "tables": [],
+     "native": true
+    },
+    {
+     "card_id": 75,
+     "name": "Score by Level, Primary",
+     "db": "BBS Analytics",
+     "tables": [],
+     "native": true
+    },
+    {
+     "card_id": 74,
+     "name": "Score by Classroom, Primary",
+     "db": "BBS Analytics",
+     "tables": [],
+     "native": true
+    }
+   ]
+  },
+  "3": {
+   "name": "Level Performance Summary VS 3-Years Average (By Subject)",
+   "tabs": [
+    "Level Summary"
+   ],
+   "params": [
+    "Academic Year",
+    "Component",
+    "Campus",
+    "Subject",
+    "Level",
+    "Min Score",
+    "Max Score",
+    "Classroom"
+   ],
+   "cards": [
+    {
+     "card_id": 48,
+     "name": "Mark Distribution Last 3 Year",
+     "db": "BBS Analytics",
+     "tables": [],
+     "native": true
+    },
+    {
+     "card_id": 48,
+     "name": "Mark Distribution Last 3 Year",
+     "db": "BBS Analytics",
+     "tables": [],
+     "native": true
+    }
+   ]
+  },
+  "5": {
+   "name": "Component Comparison",
+   "tabs": [],
+   "params": [
+    "Academic Year",
+    "Component 1",
+    "Component 2",
+    "Subject",
+    "Level",
+    "Campus"
+   ],
+   "cards": [
+    {
+     "card_id": 122,
+     "name": "Percentile Benchmark",
+     "db": "BBS Analytics",
+     "tables": [],
+     "native": true
+    },
+    {
+     "card_id": 122,
+     "name": "Percentile Benchmark",
+     "db": "BBS Analytics",
+     "tables": [],
+     "native": true
+    }
+   ]
+  },
+  "7": {
+   "name": "Component Average VS BBS Benchmark Last 3-Years (Percentile Quartiles)",
+   "tabs": [],
+   "params": [
+    "Academic Year",
+    "Component",
+    "Subject",
+    "Level",
+    "Campus"
+   ],
+   "cards": [
+    {
+     "card_id": 122,
+     "name": "Percentile Benchmark",
+     "db": "BBS Analytics",
+     "tables": [],
+     "native": true
+    },
+    {
+     "card_id": 126,
+     "name": "Component X Years Benchmark",
+     "db": "BBS Analytics",
+     "tables": [],
+     "native": true
+    }
+   ]
+  },
+  "9": {
+   "name": "LO Grade",
+   "tabs": [
+    "P1 - P2"
+   ],
+   "params": [
+    "Academic Year",
+    "Term",
+    "Campus",
+    "Subject",
+    "Level",
+    "Classroom",
+    "Min Score",
+    "Max Score",
+    "Student"
+   ],
+   "cards": [
+    {
+     "card_id": 88,
+     "name": "LO Grade",
+     "db": "BBS Prod",
+     "tables": [
+      "view_lo_grade"
+     ],
+     "native": true
+    }
+   ]
+  },
+  "10": {
+   "name": "P3 - 6 Grade",
+   "tabs": [
+    "P1 - P2"
+   ],
+   "params": [
+    "Academic Year",
+    "Campus",
+    "Subject",
+    "Level",
+    "Classroom",
+    "Min Score",
+    "Max Score",
+    "Student"
+   ],
+   "cards": [
+    {
+     "card_id": 89,
+     "name": "P3-6 Grade",
+     "db": "BBS Prod",
+     "tables": [],
+     "native": true
+    }
+   ]
+  },
+  "12": {
+   "name": "Component Score Tracking 5-Years (Percentile Quartiles & Average)",
+   "tabs": [],
+   "params": [
+    "Academic Year",
+    "Component",
+    "Subject",
+    "Level",
+    "Campus"
+   ],
+   "cards": [
+    {
+     "card_id": 123,
+     "name": "Component 5 Years Campus (Chart)",
+     "db": "BBS Analytics",
+     "tables": [],
+     "native": true
+    }
+   ]
+  },
+  "13": {
+   "name": "Cohort Tracking (By Subject)",
+   "tabs": [],
+   "params": [
+    "Academic Year",
+    "Level",
+    "Component",
+    "Campus",
+    "Subject 1",
+    "Subject 2",
+    "Subject 3",
+    "Subject 4"
+   ],
+   "cards": [
+    {
+     "card_id": 115,
+     "name": "Cohort Tracking - Subject",
+     "db": "BBS Analytics",
+     "tables": [],
+     "native": true
+    },
+    {
+     "card_id": 115,
+     "name": "Cohort Tracking - Subject",
+     "db": "BBS Analytics",
+     "tables": [],
+     "native": true
+    },
+    {
+     "card_id": 115,
+     "name": "Cohort Tracking - Subject",
+     "db": "BBS Analytics",
+     "tables": [],
+     "native": true
+    },
+    {
+     "card_id": 115,
+     "name": "Cohort Tracking - Subject",
+     "db": "BBS Analytics",
+     "tables": [],
+     "native": true
+    },
+    {
+     "card_id": 127,
+     "name": "Cohort Tracking - Chinese",
+     "db": "BBS Analytics",
+     "tables": [],
+     "native": true
+    }
+   ]
+  },
+  "18": {
+   "name": "Student Performance Summary (By Weighted Average)",
+   "tabs": [
+    "Level Summary",
+    "Class Summary",
+    "Student List",
+    "Score Tracking"
+   ],
+   "params": [
+    "Academic Year",
+    "Component",
+    "Campus",
+    "Level",
+    "Min Score",
+    "Max Score",
+    "Classroom",
+    "Student"
+   ],
+   "cards": [
+    {
+     "card_id": 155,
+     "name": "score_student_primary_weighted",
+     "db": "BBS Analytics",
+     "tables": [
+      "aisb_grade_cat_s"
+     ],
+     "native": true
+    },
+    {
+     "card_id": 167,
+     "name": "cohort_tracking_weighted_student",
+     "db": "BBS Analytics",
+     "tables": [],
+     "native": true
+    },
+    {
+     "card_id": 154,
+     "name": "score_classroom_primary_weighted",
+     "db": "BBS Analytics",
+     "tables": [],
+     "native": true
+    },
+    {
+     "card_id": 151,
+     "name": "score_level_primary_weighted",
+     "db": "BBS Analytics",
+     "tables": [],
+     "native": true
+    },
+    {
+     "card_id": 151,
+     "name": "score_level_primary_weighted",
+     "db": "BBS Analytics",
+     "tables": [],
+     "native": true
+    },
+    {
+     "card_id": 154,
+     "name": "score_classroom_primary_weighted",
+     "db": "BBS Analytics",
+     "tables": [],
+     "native": true
+    },
+    {
+     "card_id": 151,
+     "name": "score_level_primary_weighted",
+     "db": "BBS Analytics",
+     "tables": [],
+     "native": true
+    },
+    {
+     "card_id": 154,
+     "name": "score_classroom_primary_weighted",
+     "db": "BBS Analytics",
+     "tables": [],
+     "native": true
+    }
+   ]
+  },
+  "19": {
+   "name": "Level Performance Summary VS 3-Years Average (By Weighted Average)",
+   "tabs": [
+    "Level Summary"
+   ],
+   "params": [
+    "Academic Year",
+    "Component",
+    "Campus",
+    "Subject",
+    "Level",
+    "Min Score",
+    "Max Score",
+    "Classroom"
+   ],
+   "cards": [
+    {
+     "card_id": 156,
+     "name": "mark_dist_last_3_years_weighted",
+     "db": "BBS Analytics",
+     "tables": [],
+     "native": true
+    },
+    {
+     "card_id": 156,
+     "name": "mark_dist_last_3_years_weighted",
+     "db": "BBS Analytics",
+     "tables": [],
+     "native": true
+    }
+   ]
+  },
+  "20": {
+   "name": "Cohort Tracking (By Weighted Average)",
+   "tabs": [],
+   "params": [
+    "Academic Year",
+    "Level",
+    "Component",
+    "Campus",
+    "Subject 1",
+    "Subject 2",
+    "Subject 3",
+    "Subject 4"
+   ],
+   "cards": [
+    {
+     "card_id": 157,
+     "name": "cohort_tracking_weighted",
+     "db": "BBS Analytics",
+     "tables": [],
+     "native": true
+    }
+   ]
+  },
+  "21": {
+   "name": "Weighted Average VS BBS Benchmark Last 3-Years (Percentile Quartiles)",
+   "tabs": [],
+   "params": [
+    "Academic Year",
+    "Component",
+    "Level",
+    "Campus"
+   ],
+   "cards": [
+    {
+     "card_id": 158,
+     "name": "percentile_benchmark_weighted",
+     "db": "BBS Analytics",
+     "tables": [],
+     "native": true
+    },
+    {
+     "card_id": 159,
+     "name": "weighted_percentile_benchmark_xyears",
+     "db": "BBS Analytics",
+     "tables": [],
+     "native": true
+    }
+   ]
+  },
+  "22": {
+   "name": "Weighted Score Tracking 5-Years (Percentile Quartiles & Average)",
+   "tabs": [],
+   "params": [
+    "Academic Year",
+    "Component",
+    "Level",
+    "Campus"
+   ],
+   "cards": [
+    {
+     "card_id": 165,
+     "name": "weighted_5_years_campus",
+     "db": "BBS Analytics",
+     "tables": [],
+     "native": true
+    }
+   ]
+  },
+  "23": {
+   "name": "Weighted Comparison",
+   "tabs": [],
+   "params": [
+    "Academic Year",
+    "Component 1",
+    "Component 2",
+    "Subject",
+    "Level",
+    "Campus"
+   ],
+   "cards": [
+    {
+     "card_id": 158,
+     "name": "percentile_benchmark_weighted",
+     "db": "BBS Analytics",
+     "tables": [],
+     "native": true
+    },
+    {
+     "card_id": 158,
+     "name": "percentile_benchmark_weighted",
+     "db": "BBS Analytics",
+     "tables": [],
+     "native": true
+    }
+   ]
+  },
+  "26": {
+   "name": "Student Performance Summary (Lower Grade) - LO",
+   "tabs": [
+    "Level Summary",
+    "Class Summary",
+    "Student List"
+   ],
+   "params": [
+    "Academic Year",
+    "Component",
+    "Campus",
+    "Classroom",
+    "Subject",
+    "Code",
+    "Level",
+    "Min Score",
+    "Max Score",
+    "Description"
+   ],
+   "cards": [
+    {
+     "card_id": 172,
+     "name": "Score by Student - LO",
+     "db": "BBS Prod",
+     "tables": [],
+     "native": true
+    },
+    {
+     "card_id": 174,
+     "name": "Score by Classroom - LO",
+     "db": "BBS Prod",
+     "tables": [],
+     "native": true
+    },
+    {
+     "card_id": 173,
+     "name": "Score by Level - LO",
+     "db": "BBS Prod",
+     "tables": [],
+     "native": true
+    },
+    {
+     "card_id": 174,
+     "name": "Score by Classroom - LO",
+     "db": "BBS Prod",
+     "tables": [],
+     "native": true
+    },
+    {
+     "card_id": 173,
+     "name": "Score by Level - LO",
+     "db": "BBS Prod",
+     "tables": [],
+     "native": true
+    },
+    {
+     "card_id": 259,
+     "name": "Score by Level - LO - BAR",
+     "db": "BBS Prod",
+     "tables": [],
+     "native": false
+    },
+    {
+     "card_id": 174,
+     "name": "Score by Classroom - LO",
+     "db": "BBS Prod",
+     "tables": [],
+     "native": true
+    },
+    {
+     "card_id": 173,
+     "name": "Score by Level - LO",
+     "db": "BBS Prod",
+     "tables": [],
+     "native": true
+    }
+   ]
+  },
+  "27": {
+   "name": "Primary Awardees",
+   "tabs": [
+    "Student List",
+    "Upper Award Detail",
+    "Lower & Positive Award Detail",
+    "LO Score"
+   ],
+   "params": [
+    "Academic Year",
+    "Campus",
+    "Classroom",
+    "Level",
+    "Award",
+    "Type",
+    "Student",
+    "Subject"
+   ],
+   "cards": [
+    {
+     "card_id": 185,
+     "name": "Primary Awadees",
+     "db": "BBS Prod",
+     "tables": [
+      "view_primary_awardees"
+     ],
+     "native": true
+    },
+    {
+     "card_id": 291,
+     "name": "Q_Break_Down_LO_Award",
+     "db": "BBS Prod",
+     "tables": [],
+     "native": false
+    },
+    {
+     "card_id": 293,
+     "name": "Q Upper Award Detail",
+     "db": "BBS Prod",
+     "tables": [],
+     "native": false
+    },
+    {
+     "card_id": 208,
+     "name": "LO Raw Data - Question",
+     "db": "BBS Prod",
+     "tables": [],
+     "native": false
+    }
+   ]
+  },
+  "28": {
+   "name": "E Badges Student Result",
+   "tabs": [
+    "Summary",
+    "Raw"
+   ],
+   "params": [
+    "Academic Year",
+    "Campus",
+    "Classroom",
+    "Level",
+    "Term",
+    "Status",
+    "Character",
+    "Student"
+   ],
+   "cards": [
+    {
+     "card_id": 186,
+     "name": "Ebadge Mark",
+     "db": "BBS Prod",
+     "tables": [
+      "view_ebadge_summary"
+     ],
+     "native": true
+    },
+    {
+     "card_id": 218,
+     "name": "ebadges - Question",
+     "db": "BBS Prod",
+     "tables": [],
+     "native": false
+    }
+   ]
+  },
+  "29": {
+   "name": "Student Leaps",
+   "tabs": [],
+   "params": [
+    "Academic Year",
+    "Category",
+    "Event",
+    "Campus",
+    "Classroom",
+    "Student"
+   ],
+   "cards": [
+    {
+     "card_id": 189,
+     "name": "Leaps Mark - Data List",
+     "db": "BBS Prod",
+     "tables": [],
+     "native": false
+    }
+   ]
+  },
+  "33": {
+   "name": "CCA Grade",
+   "tabs": [
+    "Unmark Coordinator",
+    "CCA Grade"
+   ],
+   "params": [
+    "Academic Year",
+    "Campus",
+    "CCA"
+   ],
+   "cards": [
+    {
+     "card_id": 251,
+     "name": "CCA Mark - All:Q",
+     "db": "BBS Prod",
+     "tables": [],
+     "native": false
+    },
+    {
+     "card_id": 252,
+     "name": "CCA Coordinator Unmark",
+     "db": "BBS Prod",
+     "tables": [],
+     "native": false
+    }
+   ]
+  },
+  "36": {
+   "name": "Number of Student Classroom",
+   "tabs": [],
+   "params": [
+    "AY",
+    "Text"
+   ],
+   "cards": [
+    {
+     "card_id": 265,
+     "name": "Number of Student Classroom, Count",
+     "db": "BBS Prod",
+     "tables": [],
+     "native": false
+    }
+   ]
+  },
+  "37": {
+   "name": "Student Summary",
+   "tabs": [],
+   "params": [
+    "Campus",
+    "Level",
+    "Classroom"
+   ],
+   "cards": [
+    {
+     "card_id": 269,
+     "name": "Student Active Current AY - BAR",
+     "db": "BBS Prod",
+     "tables": [],
+     "native": false
+    },
+    {
+     "card_id": 270,
+     "name": "Student Active Current AY - TABLE PROGRAMME",
+     "db": "BBS Prod",
+     "tables": [],
+     "native": false
+    },
+    {
+     "card_id": 268,
+     "name": "Student Active Current AY",
+     "db": "BBS Prod",
+     "tables": [],
+     "native": false
+    },
+    {
+     "card_id": 267,
+     "name": "Student Active Primary",
+     "db": "BBS Prod",
+     "tables": [],
+     "native": false
+    }
+   ]
+  },
+  "40": {
+   "name": "Monitoring Grade",
+   "tabs": [],
+   "params": [
+    "AY",
+    "Term",
+    "Campus",
+    "Subject",
+    "Category",
+    "Number"
+   ],
+   "cards": [
+    {
+     "card_id": 275,
+     "name": "Grade Student (Q)",
+     "db": "BBS Prod",
+     "tables": [],
+     "native": false
+    }
+   ]
+  },
+  "41": {
+   "name": "Progress Award",
+   "tabs": [
+    "Level",
+    "Classroom"
+   ],
+   "params": [
+    "AY",
+    "Campus",
+    "Level",
+    "Classroom",
+    "Student",
+    "Award"
+   ],
+   "cards": [
+    {
+     "card_id": 278,
+     "name": "Progress Award Level Primary",
+     "db": "BBS Analytics",
+     "tables": [],
+     "native": false
+    },
+    {
+     "card_id": 280,
+     "name": "Progress Award Classroom Primary",
+     "db": "BBS Analytics",
+     "tables": [],
+     "native": false
+    }
+   ]
+  },
+  "42": {
+   "name": "Student FTP Score",
+   "tabs": [
+    "Term Badges",
+    "Term Category",
+    "FTP Evaluation Raw",
+    "Final Result"
+   ],
+   "params": [
+    "AY",
+    "Campus",
+    "Level",
+    "Classroom",
+    "Student",
+    "Subject",
+    "Character",
+    "Term",
+    "FTP Eval Section"
+   ],
+   "cards": [
+    {
+     "card_id": 282,
+     "name": "Q_FTP_SCORE_1",
+     "db": "BBS Analytics",
+     "tables": [],
+     "native": false
+    },
+    {
+     "card_id": 284,
+     "name": "Q_FTP_SCORE_2",
+     "db": "BBS Analytics",
+     "tables": [],
+     "native": false
+    },
+    {
+     "card_id": 286,
+     "name": "Q_FTP_SCORE_3",
+     "db": "BBS Analytics",
+     "tables": [],
+     "native": false
+    },
+    {
+     "card_id": 289,
+     "name": "Q_FTP_SCORE_EVAL",
+     "db": "BBS Analytics",
+     "tables": [],
+     "native": false
+    }
+   ]
+  },
+  "43": {
+   "name": "Breakdown LO Award",
+   "tabs": [],
+   "params": [
+    "AY",
+    "Campus",
+    "Level",
+    "Classroom",
+    "Student"
+   ],
+   "cards": [
+    {
+     "card_id": 291,
+     "name": "Q_Break_Down_LO_Award",
+     "db": "BBS Prod",
+     "tables": [],
+     "native": false
+    }
+   ]
+  }
+ },
+ "questions": {
+  "73": {
+   "archived": false,
+   "database_id": 2,
+   "collection_id": 15,
+   "database_name": "BBS Analytics",
+   "name": "Score by Student, Primary",
+   "type": "question",
+   "query_summary": "SQL: select * from aisb_grade_cat agc where programme ilike '%primary%' and score > -1 [[AND agc.academic_year IN ({{academic_year}})]] [[AND lower(agc.student) like lower(concat('%',{{student}},'%'))]] [[AND agc.cat_component IN ({{component}})]] [[AND agc.programme IN ({{programme}})]] [[AND agc.level \u00e2\u20ac\u00a6",
+   "collection_path": "Base Data/SUBJECT",
+   "id": 73,
+   "display": "table",
+   "template_tags": {
+    "min_score": {
+     "default": null,
+     "type": "number",
+     "name": "min_score",
+     "id": "3f064fc4-dcb6-4117-9b20-be1ad075d783",
+     "display-name": "Min Score",
+     "widget-type": null
+    },
+    "max_score": {
+     "default": null,
+     "type": "number",
+     "name": "max_score",
+     "id": "541e3379-bab4-4d9a-86d9-fa514e1a2f65",
+     "display-name": "Max Score",
+     "widget-type": null
+    },
+    "component": {
+     "id": "a929677b-1ab9-48e7-8c48-a92c8fd00d45",
+     "type": "text",
+     "name": "component",
+     "display-name": "Component"
+    },
+    "level": {
+     "id": "adf0c4c7-f75f-46c4-9cd1-f58712112e19",
+     "type": "text",
+     "name": "level",
+     "display-name": "Level"
+    },
+    "student": {
+     "id": "8614b386-26e5-4fbe-8a1f-4a41843c1699",
+     "type": "text",
+     "name": "student",
+     "display-name": "Student"
+    },
+    "subject": {
+     "id": "b03a4b21-cedc-47db-9dfb-702916bba3af",
+     "type": "text",
+     "name": "subject",
+     "display-name": "Subject"
+    },
+    "academic_year": {
+     "id": "64caa2bf-da07-4068-852d-5cb47c2931fc",
+     "type": "text",
+     "name": "academic_year",
+     "display-name": "Academic Year"
+    },
+    "programme": {
+     "id": "262d0111-98b2-4e91-b4e3-3fd88ab72ee8",
+     "type": "text",
+     "name": "programme",
+     "display-name": "Programme"
+    },
+    "classroom": {
+     "id": "0f7bd023-b61f-4116-9ccc-ff262c119def",
+     "type": "text",
+     "name": "classroom",
+     "display-name": "Classroom"
+    }
+   },
+   "parameters": [
+    {
+     "id": "3f064fc4-dcb6-4117-9b20-be1ad075d783",
+     "type": "number/=",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "min_score"
+      ]
+     ],
+     "name": "Min Score",
+     "slug": "min_score"
+    },
+    {
+     "id": "541e3379-bab4-4d9a-86d9-fa514e1a2f65",
+     "type": "number/=",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "max_score"
+      ]
+     ],
+     "name": "Max Score",
+     "slug": "max_score"
+    },
+    {
+     "id": "a929677b-1ab9-48e7-8c48-a92c8fd00d45",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "component"
+      ]
+     ],
+     "name": "Component",
+     "slug": "component"
+    },
+    {
+     "id": "adf0c4c7-f75f-46c4-9cd1-f58712112e19",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "level"
+      ]
+     ],
+     "name": "Level",
+     "slug": "level"
+    },
+    {
+     "id": "8614b386-26e5-4fbe-8a1f-4a41843c1699",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "student"
+      ]
+     ],
+     "name": "Student",
+     "slug": "student"
+    },
+    {
+     "id": "b03a4b21-cedc-47db-9dfb-702916bba3af",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "subject"
+      ]
+     ],
+     "name": "Subject",
+     "slug": "subject"
+    },
+    {
+     "id": "64caa2bf-da07-4068-852d-5cb47c2931fc",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "academic_year"
+      ]
+     ],
+     "name": "Academic Year",
+     "slug": "academic_year"
+    },
+    {
+     "id": "262d0111-98b2-4e91-b4e3-3fd88ab72ee8",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "programme"
+      ]
+     ],
+     "name": "Programme",
+     "slug": "programme"
+    },
+    {
+     "id": "0f7bd023-b61f-4116-9ccc-ff262c119def",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "classroom"
+      ]
+     ],
+     "name": "Classroom",
+     "slug": "classroom"
+    }
+   ]
+  },
+  "74": {
+   "archived": false,
+   "database_id": 2,
+   "collection_id": 15,
+   "database_name": "BBS Analytics",
+   "name": "Score by Classroom, Primary",
+   "type": "question",
+   "query_summary": "SQL: SELECT *, concat (sc.total_score, ' of ', sc.total_std) as no_of_std FROM {{#39-score-by-classroom}} as sc WHERE sc.programme ILIKE '%primary%' AND sc.score_type = -1 [[AND sc.academic_year IN ({{academic_year}})]] [[AND sc.component IN ({{component}})]] [[AND sc.programme IN ({{programme}})]] [[AND\u00e2\u20ac\u00a6",
+   "collection_path": "Base Data/SUBJECT",
+   "id": 74,
+   "display": "table",
+   "template_tags": {
+    "#39-score-by-classroom": {
+     "card-id": 39,
+     "type": "card",
+     "name": "#39-score-by-classroom",
+     "id": "bbd40349-2ff5-4bdc-a3ee-c2cb4a545f80",
+     "display-name": "#39 Score By Classroom"
+    },
+    "programme": {
+     "id": "7b9ba91e-c25b-49d4-bfd7-655db6a6f7a7",
+     "type": "text",
+     "name": "programme",
+     "display-name": "Programme"
+    },
+    "level": {
+     "id": "bca1e0c0-6af2-4830-b8fc-d056d3262ac0",
+     "type": "text",
+     "name": "level",
+     "display-name": "Level"
+    },
+    "component": {
+     "id": "c1023177-6243-47b6-b119-bc8a414671b3",
+     "type": "text",
+     "name": "component",
+     "display-name": "Component"
+    },
+    "subject": {
+     "id": "70165f11-1c72-4f8d-add0-89e534546f53",
+     "type": "text",
+     "name": "subject",
+     "display-name": "Subject"
+    },
+    "classroom": {
+     "id": "665ca2d0-15e2-49d6-8c4e-54250f6df2a1",
+     "type": "text",
+     "name": "classroom",
+     "display-name": "Classroom"
+    },
+    "academic_year": {
+     "id": "ba3fc37b-afc7-4a69-af5a-539d31beb0ef",
+     "type": "text",
+     "name": "academic_year",
+     "display-name": "Academic Year"
+    }
+   },
+   "parameters": [
+    {
+     "id": "7b9ba91e-c25b-49d4-bfd7-655db6a6f7a7",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "programme"
+      ]
+     ],
+     "name": "Programme",
+     "slug": "programme"
+    },
+    {
+     "id": "bca1e0c0-6af2-4830-b8fc-d056d3262ac0",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "level"
+      ]
+     ],
+     "name": "Level",
+     "slug": "level"
+    },
+    {
+     "id": "c1023177-6243-47b6-b119-bc8a414671b3",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "component"
+      ]
+     ],
+     "name": "Component",
+     "slug": "component"
+    },
+    {
+     "id": "70165f11-1c72-4f8d-add0-89e534546f53",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "subject"
+      ]
+     ],
+     "name": "Subject",
+     "slug": "subject"
+    },
+    {
+     "id": "665ca2d0-15e2-49d6-8c4e-54250f6df2a1",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "classroom"
+      ]
+     ],
+     "name": "Classroom",
+     "slug": "classroom"
+    },
+    {
+     "id": "ba3fc37b-afc7-4a69-af5a-539d31beb0ef",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "academic_year"
+      ]
+     ],
+     "name": "Academic Year",
+     "slug": "academic_year",
+     "values_query_type": "list",
+     "values_source_type": "card",
+     "values_source_config": {
+      "card_id": 66,
+      "value_field": [
+       "field",
+       "academic_year",
+       {
+        "base-type": "type/Text"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "75": {
+   "archived": false,
+   "database_id": 2,
+   "collection_id": 15,
+   "database_name": "BBS Analytics",
+   "name": "Score by Level, Primary",
+   "type": "question",
+   "query_summary": "SQL: SELECT *, concat (sl.total_score, ' of ', sl.total_std) as no_of_std FROM {{#72-score-by-level}} as sl WHERE sl.programme ILIKE '%primary%' AND sl.score_type = -1 AND sl.total_score > 0 AND sl.min_score > 0 AND sl.max_score > 0 AND sl.mean_score > 0 [[AND sl.academic_year = {{academic_year}}]] [[AND\u00e2\u20ac\u00a6",
+   "collection_path": "Base Data/SUBJECT",
+   "id": 75,
+   "display": "table",
+   "template_tags": {
+    "#72-score-by-level": {
+     "card-id": 72,
+     "type": "card",
+     "name": "#72-score-by-level",
+     "id": "c20ccd1e-bab7-4ede-af83-29c339e96945",
+     "display-name": "#72 Score By Level"
+    },
+    "academic_year": {
+     "id": "9a546f3c-5b8e-4d9a-b603-9d30f55f9fc7",
+     "type": "text",
+     "name": "academic_year",
+     "display-name": "Academic Year"
+    },
+    "programme": {
+     "id": "0d0a321e-c002-4201-861a-ab727681b604",
+     "type": "text",
+     "name": "programme",
+     "display-name": "Programme"
+    },
+    "level": {
+     "id": "59ba79bc-d550-48a2-8c0e-7644d03c5529",
+     "type": "text",
+     "name": "level",
+     "display-name": "Level"
+    },
+    "component": {
+     "id": "84e9e9dd-cf59-40b1-b7a4-19ca8c890427",
+     "type": "text",
+     "name": "component",
+     "display-name": "Component"
+    },
+    "subject": {
+     "id": "4646ef54-949e-4c3d-b075-59f7aa6593e9",
+     "type": "text",
+     "name": "subject",
+     "display-name": "Subject"
+    }
+   },
+   "parameters": [
+    {
+     "id": "9a546f3c-5b8e-4d9a-b603-9d30f55f9fc7",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "academic_year"
+      ]
+     ],
+     "name": "Academic Year",
+     "slug": "academic_year"
+    },
+    {
+     "id": "0d0a321e-c002-4201-861a-ab727681b604",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "programme"
+      ]
+     ],
+     "name": "Programme",
+     "slug": "programme"
+    },
+    {
+     "id": "59ba79bc-d550-48a2-8c0e-7644d03c5529",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "level"
+      ]
+     ],
+     "name": "Level",
+     "slug": "level"
+    },
+    {
+     "id": "84e9e9dd-cf59-40b1-b7a4-19ca8c890427",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "component"
+      ]
+     ],
+     "name": "Component",
+     "slug": "component"
+    },
+    {
+     "id": "4646ef54-949e-4c3d-b075-59f7aa6593e9",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "subject"
+      ]
+     ],
+     "name": "Subject",
+     "slug": "subject"
+    }
+   ]
+  },
+  "48": {
+   "archived": false,
+   "database_id": 2,
+   "collection_id": 15,
+   "database_name": "BBS Analytics",
+   "name": "Mark Distribution Last 3 Year",
+   "type": "question",
+   "query_summary": "SQL: WITH selected_year AS ( SELECT DISTINCT academic_year_id FROM aisb_grade_cat_level WHERE academic_year_id = {{academic_year}} ), aggregated AS ( SELECT programme, level, n20, n21_49, n50_54, n55_64, n65_74, n75_84, n85, total_score, min_score, max_score, mean_score, sd_score, pg, ROUND(pg::numeric /\u00e2\u20ac\u00a6",
+   "collection_path": "Base Data/SUBJECT",
+   "id": 48,
+   "display": "table",
+   "template_tags": {
+    "academic_year": {
+     "required": true,
+     "name": "academic_year",
+     "type": "number",
+     "id": "747fee9f-1851-401b-9bcd-724a08a50d86",
+     "display-name": "Academic Year",
+     "default": [
+      "25"
+     ]
+    },
+    "subject": {
+     "required": true,
+     "type": "text",
+     "name": "subject",
+     "id": "19b0435e-c837-4da0-b25d-f2553b385c38",
+     "display-name": "Subject",
+     "default": [
+      "English Language"
+     ]
+    },
+    "programme": {
+     "required": false,
+     "type": "text",
+     "name": "programme",
+     "id": "9439088b-d9d1-483e-9dc7-8aab89e107f9",
+     "display-name": "Programme",
+     "default": [
+      "Pantai Indah Kapuk Primary"
+     ]
+    },
+    "component": {
+     "required": true,
+     "type": "text",
+     "name": "component",
+     "id": "0e7e3216-dd62-4ba9-b3e8-0df26b292704",
+     "display-name": "Component",
+     "default": [
+      "CAT 1"
+     ]
+    }
+   },
+   "parameters": [
+    {
+     "slug": "academic_year",
+     "values_query_type": "list",
+     "default": [
+      "25"
+     ],
+     "name": "Academic Year",
+     "type": "number/=",
+     "values_source_type": "static-list",
+     "id": "747fee9f-1851-401b-9bcd-724a08a50d86",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "academic_year"
+      ]
+     ],
+     "values_source_config": {
+      "values": [
+       [
+        "15",
+        "2014/2015"
+       ],
+       [
+        "16",
+        "2015/2016"
+       ],
+       [
+        "17",
+        "2016/2017"
+       ],
+       [
+        "18",
+        "2017/2018"
+       ],
+       [
+        "19",
+        "2018/2019"
+       ],
+       [
+        "20",
+        "2019/2020"
+       ],
+       [
+        "21",
+        "2020/2021"
+       ],
+       [
+        "22",
+        "2021/2022"
+       ],
+       [
+        "23",
+        "2022/2023"
+       ],
+       [
+        "24",
+        "2023/2024"
+       ],
+       [
+        "25",
+        "2024/2025"
+       ]
+      ]
+     },
+     "required": true
+    },
+    {
+     "slug": "subject",
+     "values_query_type": "list",
+     "default": [
+      "English Language"
+     ],
+     "name": "Subject",
+     "type": "category",
+     "values_source_type": "card",
+     "id": "19b0435e-c837-4da0-b25d-f2553b385c38",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "subject"
+      ]
+     ],
+     "values_source_config": {
+      "card_id": 68,
+      "value_field": [
+       "field",
+       "subject",
+       {
+        "base-type": "type/Text"
+       }
+      ]
+     },
+     "required": true
+    },
+    {
+     "slug": "programme",
+     "values_query_type": "list",
+     "default": [
+      "Pantai Indah Kapuk Primary"
+     ],
+     "name": "Programme",
+     "type": "category",
+     "values_source_type": "card",
+     "id": "9439088b-d9d1-483e-9dc7-8aab89e107f9",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "programme"
+      ]
+     ],
+     "values_source_config": {
+      "card_id": 66,
+      "value_field": [
+       "field",
+       "programme",
+       {
+        "base-type": "type/Text"
+       }
+      ]
+     },
+     "required": false
+    },
+    {
+     "slug": "component",
+     "values_query_type": "list",
+     "default": [
+      "CAT 1"
+     ],
+     "name": "Component",
+     "type": "category",
+     "values_source_type": "card",
+     "id": "0e7e3216-dd62-4ba9-b3e8-0df26b292704",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "component"
+      ]
+     ],
+     "values_source_config": {
+      "card_id": 66,
+      "value_field": [
+       "field",
+       "component",
+       {
+        "base-type": "type/Text"
+       }
+      ]
+     },
+     "required": true
+    }
+   ]
+  },
+  "122": {
+   "archived": false,
+   "database_id": 2,
+   "collection_id": 15,
+   "database_name": "BBS Analytics",
+   "name": "Percentile Benchmark",
+   "type": "question",
+   "query_summary": "SQL: WITH selected_year AS ( SELECT DISTINCT academic_year_id FROM aisb_grade_cat_level WHERE academic_year_id = {{academic_year}} ), aggregated AS ( -- Current year data SELECT agcl.programme, agcl.level, agcl.pd25, agcl.pd50, agcl.pd75, agcl.total_score as \"Total Students\", 9 as sort_ord FROM aisb_grad\u00e2\u20ac\u00a6",
+   "collection_path": "Base Data/SUBJECT",
+   "id": 122,
+   "display": "bar",
+   "template_tags": {
+    "academic_year": {
+     "default": [
+      "25"
+     ],
+     "type": "number",
+     "name": "academic_year",
+     "id": "9455839e-f617-4b9b-bae9-8a764b83503b",
+     "display-name": "Academic Year",
+     "required": true
+    },
+    "subject": {
+     "required": true,
+     "type": "text",
+     "name": "subject",
+     "id": "1540ff5b-c909-4190-85d2-d975bd7c9184",
+     "display-name": "Subject",
+     "default": [
+      "English Language"
+     ]
+    },
+    "level": {
+     "required": true,
+     "type": "text",
+     "name": "level",
+     "id": "9b63ba43-9ed1-4d05-9baa-0f0868485978",
+     "display-name": "Level",
+     "default": [
+      "Primary 3"
+     ]
+    },
+    "component": {
+     "required": true,
+     "type": "text",
+     "name": "component",
+     "id": "880743c1-6773-4e22-8dba-1561aebe4252",
+     "display-name": "Component",
+     "default": [
+      "CAT 1"
+     ]
+    },
+    "programme": {
+     "id": "76a9f0ed-e323-4c2b-8ee5-91cda76013f7",
+     "type": "text",
+     "name": "programme",
+     "display-name": "Programme"
+    }
+   },
+   "parameters": [
+    {
+     "slug": "academic_year",
+     "values_query_type": "list",
+     "default": [
+      "25"
+     ],
+     "name": "Academic Year",
+     "type": "number/=",
+     "values_source_type": "static-list",
+     "id": "9455839e-f617-4b9b-bae9-8a764b83503b",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "academic_year"
+      ]
+     ],
+     "values_source_config": {
+      "values": [
+       [
+        "15",
+        "2014/2015"
+       ],
+       [
+        "16",
+        "2015/2016"
+       ],
+       [
+        "17",
+        "2016/2017"
+       ],
+       [
+        "18",
+        "2017/2018"
+       ],
+       [
+        "19",
+        "2018/2019"
+       ],
+       [
+        "20",
+        "2019/2020"
+       ],
+       [
+        "21",
+        "2020/2021"
+       ],
+       [
+        "22",
+        "2021/2022"
+       ],
+       [
+        "23",
+        "2022/2023"
+       ],
+       [
+        "24",
+        "2023/2024"
+       ],
+       [
+        "25",
+        "2024/2025"
+       ]
+      ]
+     },
+     "required": true
+    },
+    {
+     "slug": "subject",
+     "values_query_type": "list",
+     "default": [
+      "English Language"
+     ],
+     "name": "Subject",
+     "type": "category",
+     "values_source_type": "card",
+     "id": "1540ff5b-c909-4190-85d2-d975bd7c9184",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "subject"
+      ]
+     ],
+     "values_source_config": {
+      "card_id": 68,
+      "value_field": [
+       "field",
+       "subject",
+       {
+        "base-type": "type/Text"
+       }
+      ]
+     },
+     "required": true
+    },
+    {
+     "slug": "level",
+     "values_query_type": "list",
+     "default": [
+      "Primary 3"
+     ],
+     "name": "Level",
+     "type": "category",
+     "values_source_type": "card",
+     "id": "9b63ba43-9ed1-4d05-9baa-0f0868485978",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "level"
+      ]
+     ],
+     "values_source_config": {
+      "card_id": 66,
+      "value_field": [
+       "field",
+       "level",
+       {
+        "base-type": "type/Text"
+       }
+      ]
+     },
+     "required": true
+    },
+    {
+     "slug": "component",
+     "values_query_type": "list",
+     "default": [
+      "CAT 1"
+     ],
+     "name": "Component",
+     "type": "category",
+     "values_source_type": "card",
+     "id": "880743c1-6773-4e22-8dba-1561aebe4252",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "component"
+      ]
+     ],
+     "values_source_config": {
+      "card_id": 66,
+      "value_field": [
+       "field",
+       "component",
+       {
+        "base-type": "type/Text"
+       }
+      ]
+     },
+     "required": true
+    },
+    {
+     "id": "76a9f0ed-e323-4c2b-8ee5-91cda76013f7",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "programme"
+      ]
+     ],
+     "name": "Programme",
+     "slug": "programme",
+     "values_query_type": "list",
+     "values_source_type": "static-list",
+     "values_source_config": {
+      "values": [
+       "Balikpapan Primary",
+       "Bandung Primary",
+       "Kebon Jeruk Primary",
+       "Malang Primary",
+       "Pantai Indah Kapuk Primary",
+       "Semarang Primary"
+      ]
+     }
+    }
+   ]
+  },
+  "126": {
+   "archived": false,
+   "database_id": 2,
+   "collection_id": 15,
+   "database_name": "BBS Analytics",
+   "name": "Component X Years Benchmark",
+   "type": "question",
+   "query_summary": "SQL: WITH selected_year AS ( SELECT DISTINCT academic_year_id FROM aisb_grade_cat_level WHERE academic_year_id = {{academic_year}} ), aggregated AS ( -- Last 3 years individual data SELECT agc.programme, agc.level, percentile_disc(0.25) WITHIN GROUP (ORDER BY agc.score) FILTER (WHERE agc.score > -1) AS p\u00e2\u20ac\u00a6",
+   "collection_path": "Base Data/SUBJECT",
+   "id": 126,
+   "display": "bar",
+   "template_tags": {
+    "academic_year": {
+     "widget-type": null,
+     "type": "number",
+     "name": "academic_year",
+     "id": "8c5378fa-a7aa-44c6-b72d-802cb560aa21",
+     "display-name": "Academic Year",
+     "default": [
+      "25"
+     ],
+     "required": true
+    },
+    "subject": {
+     "default": [
+      "Bahasa Indonesia"
+     ],
+     "type": "text",
+     "name": "subject",
+     "id": "a77d0300-8128-4cd5-90be-5fd6669ec066",
+     "display-name": "Subject",
+     "required": true
+    },
+    "level": {
+     "default": [
+      "Primary 4"
+     ],
+     "type": "text",
+     "name": "level",
+     "id": "d9d3d9af-47ab-4cb6-98a7-ff5483bf9d02",
+     "display-name": "Level",
+     "required": true
+    },
+    "component": {
+     "default": [
+      "CAT 3"
+     ],
+     "type": "text",
+     "name": "component",
+     "id": "f46254d0-5200-4fe9-ba6c-bd8808938952",
+     "display-name": "Component",
+     "required": true
+    },
+    "years": {
+     "default": [
+      "3"
+     ],
+     "type": "number",
+     "name": "years",
+     "id": "a9e31208-b6d7-4635-9d27-41ea345fe034",
+     "display-name": "Years",
+     "required": true
+    },
+    "programme": {
+     "id": "529822af-b09f-4ec2-8b2b-73f2a967be4b",
+     "type": "text",
+     "name": "programme",
+     "display-name": "Programme"
+    }
+   },
+   "parameters": [
+    {
+     "slug": "academic_year",
+     "values_query_type": "list",
+     "default": [
+      "25"
+     ],
+     "name": "Academic Year",
+     "type": "number/=",
+     "values_source_type": "static-list",
+     "id": "8c5378fa-a7aa-44c6-b72d-802cb560aa21",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "academic_year"
+      ]
+     ],
+     "values_source_config": {
+      "values": [
+       [
+        "15",
+        "2014/2015"
+       ],
+       [
+        "16",
+        "2015/2016"
+       ],
+       [
+        "17",
+        "2016/2017"
+       ],
+       [
+        "18",
+        "2017/2018"
+       ],
+       [
+        "19",
+        "2018/2019"
+       ],
+       [
+        "20",
+        "2019/2020"
+       ],
+       [
+        "21",
+        "2020/2021"
+       ],
+       [
+        "22",
+        "2021/2022"
+       ],
+       [
+        "23",
+        "2022/2023"
+       ],
+       [
+        "24",
+        "2023/2024"
+       ],
+       [
+        "25",
+        "2024/2025"
+       ]
+      ]
+     },
+     "required": true
+    },
+    {
+     "slug": "subject",
+     "values_query_type": "list",
+     "default": [
+      "Bahasa Indonesia"
+     ],
+     "name": "Subject",
+     "type": "category",
+     "values_source_type": "static-list",
+     "id": "a77d0300-8128-4cd5-90be-5fd6669ec066",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "subject"
+      ]
+     ],
+     "values_source_config": {
+      "values": [
+       "Arts & Crafts",
+       "Bahasa Indonesia",
+       "Bahasa Indonesia Special",
+       "Chapel",
+       "Character First",
+       "Chinese Foundation",
+       "Chinese Language (Level 2S)",
+       "Chinese Language (Level 3S)",
+       "Chinese Language (Level 4S)",
+       "Chinese Language (Level 5S)",
+       "Chinese Language (Level 6S)",
+       "Chinese (Level 1)",
+       "Chinese (Level 2)",
+       "Chinese (Level 3)",
+       "Chinese (Level 4)",
+       "Chinese (Level 5)",
+       "Chinese (Level 6)",
+       "Chinese Special Programme (Level 3)",
+       "Chinese Special Programme (Level 4)",
+       "Chinese Special Programme (Level 5)",
+       "Chinese Special Programme (Level 6)",
+       "Computer Science",
+       "English Language",
+       "English Paper 1",
+       "English Paper 2",
+       "Faith Builder",
+       "FTP",
+       "Health Education",
+       "Indonesian Studies",
+       "Life Skills",
+       "Mathematics",
+       "Mathematics Foundation",
+       "Music",
+       "Music (Cello)",
+       "Music (Chimes)",
+       "Music (Choir)",
+       "Music (Clarinet)",
+       "Music (Dizi)",
+       "Music (Di Zi)",
+       "Music (Erhu)",
+       "Music (Flute)",
+       "Music(guitar)",
+       "Music (Guitar)",
+       "Music (Gu Zheng)",
+       "Music(Hu Lu Shi)",
+       "Music (Pipa)",
+       "Music (Saxophone)",
+       "Music (Trumpet)",
+       "Music (Viola)",
+       "Music (Violin)",
+       "Music (Yang Qin)",
+       "Music (Zhong Ruan)",
+       "PAL",
+       "Pendidikan Pancasila dan Kewarganegaraan",
+       "Physical Education",
+       "Project",
+       "Science"
+      ]
+     },
+     "required": true
+    },
+    {
+     "slug": "level",
+     "values_query_type": "list",
+     "default": [
+      "Primary 4"
+     ],
+     "name": "Level",
+     "type": "category",
+     "values_source_type": "static-list",
+     "id": "d9d3d9af-47ab-4cb6-98a7-ff5483bf9d02",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "level"
+      ]
+     ],
+     "values_source_config": {
+      "values": [
+       "Primary 1",
+       "Primary 2",
+       "Primary 3",
+       "Primary 4",
+       "Primary 5",
+       "Primary 6"
+      ]
+     },
+     "required": true
+    },
+    {
+     "slug": "component",
+     "values_query_type": "list",
+     "default": [
+      "CAT 3"
+     ],
+     "name": "Component",
+     "type": "category",
+     "values_source_type": "static-list",
+     "id": "f46254d0-5200-4fe9-ba6c-bd8808938952",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "component"
+      ]
+     ],
+     "values_source_config": {
+      "values": [
+       [
+        "CA 1"
+       ],
+       [
+        "CA 2"
+       ],
+       [
+        "CAT 1"
+       ],
+       [
+        "CAT 2"
+       ],
+       [
+        "CAT 3"
+       ],
+       [
+        "CAT 4"
+       ],
+       [
+        "FYE"
+       ],
+       [
+        "MYE"
+       ],
+       [
+        "FYA"
+       ],
+       [
+        "TT 1"
+       ],
+       [
+        "TT 2"
+       ],
+       [
+        "TT 3"
+       ],
+       [
+        "TT 4"
+       ],
+       [
+        "TT 5"
+       ],
+       [
+        "TT 6"
+       ],
+       [
+        "TT 7"
+       ],
+       [
+        "TT 8"
+       ],
+       [
+        "TT 9"
+       ],
+       [
+        "TT 10"
+       ],
+       [
+        "TT AVG T1"
+       ],
+       [
+        "TT AVG T2"
+       ],
+       [
+        "TT AVG T3"
+       ],
+       [
+        "TT AVG T4"
+       ]
+      ]
+     },
+     "required": true
+    },
+    {
+     "slug": "years",
+     "values_query_type": "list",
+     "default": [
+      "3"
+     ],
+     "name": "Years",
+     "type": "number/=",
+     "values_source_type": "static-list",
+     "id": "a9e31208-b6d7-4635-9d27-41ea345fe034",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "years"
+      ]
+     ],
+     "values_source_config": {
+      "values": [
+       [
+        "3"
+       ],
+       [
+        "5"
+       ]
+      ]
+     },
+     "required": true
+    },
+    {
+     "id": "529822af-b09f-4ec2-8b2b-73f2a967be4b",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "programme"
+      ]
+     ],
+     "name": "Programme",
+     "slug": "programme"
+    }
+   ]
+  },
+  "88": {
+   "archived": false,
+   "database_id": 3,
+   "collection_id": 15,
+   "database_name": "BBS Prod",
+   "name": "LO Grade",
+   "type": "question",
+   "query_summary": "SQL: select * from view_lo_grade vlg WHERE vlg.programme ILIKE '%primary%' [[AND vlg.ay IN ({{academic_year}})]] [[AND vlg.term IN ({{term}})]] [[AND vlg.programme IN ({{programme}})]] [[AND vlg.level IN ({{level}})]] [[AND vlg.subject IN ({{subject}})]] [[AND vlg.classroom IN ({{classroom}})]] [[AND vlg\u00e2\u20ac\u00a6",
+   "collection_path": "Base Data/SUBJECT",
+   "id": 88,
+   "display": "table",
+   "template_tags": {
+    "min_score": {
+     "default": null,
+     "type": "number",
+     "name": "min_score",
+     "id": "271b27fb-6f7a-47cc-8d50-f9a0ff7d940e",
+     "display-name": "Min Score",
+     "widget-type": null
+    },
+    "max_score": {
+     "default": null,
+     "type": "number",
+     "name": "max_score",
+     "id": "c6e8eff1-c6a0-4136-8c9e-60f4db7a2c54",
+     "display-name": "Max Score",
+     "widget-type": null
+    },
+    "term": {
+     "display-name": "Term",
+     "type": "number",
+     "name": "term",
+     "id": "35ee3175-c669-40dc-bc64-3eeecd2f188c",
+     "default": null
+    },
+    "level": {
+     "required": true,
+     "type": "text",
+     "name": "level",
+     "id": "c1a23fde-460b-4a07-be51-4cca5bf075bf",
+     "display-name": "Level",
+     "default": [
+      "Primary 1"
+     ]
+    },
+    "student": {
+     "id": "8104cd3a-799d-419d-8013-bd413ea7d126",
+     "type": "text",
+     "name": "student",
+     "display-name": "Student"
+    },
+    "subject": {
+     "default": [
+      "Bahasa Indonesia"
+     ],
+     "type": "text",
+     "name": "subject",
+     "id": "61cce1f0-d8d5-4646-b5ac-e8f41358edd5",
+     "display-name": "Subject",
+     "required": true
+    },
+    "academic_year": {
+     "required": true,
+     "type": "text",
+     "name": "academic_year",
+     "id": "4f0b037b-9201-4b5b-a890-583bee7f6d40",
+     "display-name": "Academic Year",
+     "default": [
+      "2024/2025"
+     ]
+    },
+    "programme": {
+     "required": true,
+     "type": "text",
+     "name": "programme",
+     "id": "b8c7a007-3979-4a33-81d7-588c1bf2aceb",
+     "display-name": "Programme",
+     "default": [
+      "Pantai Indah Kapuk Primary"
+     ]
+    },
+    "classroom": {
+     "id": "d4b24582-2ae9-4c9f-b377-095d60b83957",
+     "type": "text",
+     "name": "classroom",
+     "display-name": "Classroom"
+    },
+    "description": {
+     "id": "e5dd8820-b3c9-49eb-9308-343ae6587365",
+     "type": "text",
+     "name": "description",
+     "display-name": "Description"
+    }
+   },
+   "parameters": [
+    {
+     "id": "271b27fb-6f7a-47cc-8d50-f9a0ff7d940e",
+     "type": "number/=",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "min_score"
+      ]
+     ],
+     "name": "Min Score",
+     "slug": "min_score"
+    },
+    {
+     "id": "c6e8eff1-c6a0-4136-8c9e-60f4db7a2c54",
+     "type": "number/=",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "max_score"
+      ]
+     ],
+     "name": "Max Score",
+     "slug": "max_score"
+    },
+    {
+     "slug": "term",
+     "values_query_type": "list",
+     "name": "Term",
+     "type": "number/=",
+     "values_source_type": "static-list",
+     "id": "35ee3175-c669-40dc-bc64-3eeecd2f188c",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "term"
+      ]
+     ],
+     "values_source_config": {
+      "values": [
+       [
+        "1"
+       ],
+       [
+        "2"
+       ],
+       [
+        "3"
+       ],
+       [
+        "4"
+       ]
+      ]
+     }
+    },
+    {
+     "slug": "level",
+     "values_query_type": "list",
+     "default": [
+      "Primary 1"
+     ],
+     "name": "Level",
+     "type": "category",
+     "values_source_type": "static-list",
+     "id": "c1a23fde-460b-4a07-be51-4cca5bf075bf",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "level"
+      ]
+     ],
+     "values_source_config": {
+      "values": [
+       [
+        "Primary 1"
+       ],
+       [
+        "Primary 2"
+       ]
+      ]
+     },
+     "required": true
+    },
+    {
+     "id": "8104cd3a-799d-419d-8013-bd413ea7d126",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "student"
+      ]
+     ],
+     "name": "Student",
+     "slug": "student"
+    },
+    {
+     "slug": "subject",
+     "values_query_type": "list",
+     "default": [
+      "Bahasa Indonesia"
+     ],
+     "name": "Subject",
+     "type": "category",
+     "values_source_type": "static-list",
+     "id": "61cce1f0-d8d5-4646-b5ac-e8f41358edd5",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "subject"
+      ]
+     ],
+     "values_source_config": {
+      "values": [
+       [
+        "Arts & Crafts"
+       ],
+       [
+        "Bahasa Indonesia"
+       ],
+       [
+        "Bahasa Indonesia Special"
+       ],
+       [
+        "Character First"
+       ],
+       [
+        "Chinese Foundation"
+       ],
+       [
+        "Chinese (Level 1)"
+       ],
+       [
+        "Chinese (Level 2)"
+       ],
+       [
+        "Chinese (Level 3)"
+       ],
+       [
+        "Chinese (Level 4)"
+       ],
+       [
+        "Chinese (Level 5)"
+       ],
+       [
+        "Chinese (Level 6)"
+       ],
+       [
+        "Chinese Special Programme (Level 3)"
+       ],
+       [
+        "Chinese Special Programme (Level 4)"
+       ],
+       [
+        "Chinese Special Programme (Level 5)"
+       ],
+       [
+        "Chinese Special Programme (Level 6)"
+       ],
+       [
+        "Computer Science"
+       ],
+       [
+        "English Language"
+       ],
+       [
+        "Faith Builder"
+       ],
+       [
+        "Indonesian Studies"
+       ],
+       [
+        "Life Skills"
+       ],
+       [
+        "Mathematics"
+       ],
+       [
+        "Mathematics Foundation"
+       ],
+       [
+        "Music"
+       ],
+       [
+        "Music (Cello)"
+       ],
+       [
+        "Music (Choir)"
+       ],
+       [
+        "Music (Clarinet)"
+       ],
+       [
+        "Music (Di Zi)"
+       ],
+       [
+        "Music (Erhu)"
+       ],
+       [
+        "Music (Flute)"
+       ],
+       [
+        "Music (Guitar)"
+       ],
+       [
+        "Music (Gu Zheng)"
+       ],
+       [
+        "Music (Pipa)"
+       ],
+       [
+        "Music (Saxophone)"
+       ],
+       [
+        "Music (Trumpet)"
+       ],
+       [
+        "Music (Viola)"
+       ],
+       [
+        "Music (Violin)"
+       ],
+       [
+        "Music (Yang Qin)"
+       ],
+       [
+        "Music (Zhong Ruan)"
+       ],
+       [
+        "Pendidikan Pancasila dan Kewarganegaraan"
+       ],
+       [
+        "Physical Education"
+       ],
+       [
+        "Project"
+       ],
+       [
+        "Science"
+       ]
+      ]
+     },
+     "required": true
+    },
+    {
+     "slug": "academic_year",
+     "values_query_type": "list",
+     "default": [
+      "2024/2025"
+     ],
+     "name": "Academic Year",
+     "type": "category",
+     "values_source_type": "card",
+     "id": "4f0b037b-9201-4b5b-a890-583bee7f6d40",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "academic_year"
+      ]
+     ],
+     "values_source_config": {
+      "card_id": 87,
+      "value_field": [
+       "field",
+       "academic_year",
+       {
+        "base-type": "type/Text"
+       }
+      ]
+     },
+     "required": true
+    },
+    {
+     "slug": "programme",
+     "values_query_type": "list",
+     "default": [
+      "Pantai Indah Kapuk Primary"
+     ],
+     "name": "Programme",
+     "type": "category",
+     "values_source_type": "card",
+     "id": "b8c7a007-3979-4a33-81d7-588c1bf2aceb",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "programme"
+      ]
+     ],
+     "values_source_config": {
+      "card_id": 87,
+      "value_field": [
+       "field",
+       "programme",
+       {
+        "base-type": "type/Text"
+       }
+      ]
+     },
+     "required": true
+    },
+    {
+     "id": "d4b24582-2ae9-4c9f-b377-095d60b83957",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "classroom"
+      ]
+     ],
+     "name": "Classroom",
+     "slug": "classroom",
+     "values_query_type": "list",
+     "values_source_type": "static-list",
+     "values_source_config": {
+      "values": [
+       [
+        "Primary 1 Charity"
+       ],
+       [
+        "Primary 1 Compassion"
+       ],
+       [
+        "Primary 1 Dedication"
+       ],
+       [
+        "Primary 1 Diligence"
+       ],
+       [
+        "Primary 1 Enthusiasm"
+       ],
+       [
+        "Primary 1 Faith"
+       ],
+       [
+        "Primary 1 Grace"
+       ],
+       [
+        "Primary 1 Honesty"
+       ],
+       [
+        "Primary 1 Hope"
+       ],
+       [
+        "Primary 1 Inspiration"
+       ],
+       [
+        "Primary 1 Integrity"
+       ],
+       [
+        "Primary 1 Joy"
+       ],
+       [
+        "Primary 1 Kindness"
+       ],
+       [
+        "Primary 1 Love"
+       ],
+       [
+        "Primary 1 Obedience"
+       ],
+       [
+        "Primary 1 Passion"
+       ],
+       [
+        "Primary 1 Patience"
+       ],
+       [
+        "Primary 1 Peace"
+       ],
+       [
+        "Primary 1 Prudence"
+       ],
+       [
+        "Primary 1 Respect"
+       ],
+       [
+        "Primary 1 Teamwork"
+       ],
+       [
+        "Primary 1 Teamwork"
+       ],
+       [
+        "Primary 1 Tolerance"
+       ],
+       [
+        "Primary 1 Trustworthy"
+       ],
+       [
+        "Primary 1 Unity"
+       ],
+       [
+        "Primary 1 Wisdom"
+       ],
+       [
+        "Primary 2 Charity"
+       ],
+       [
+        "Primary 2 Compassion"
+       ],
+       [
+        "Primary 2 Courage"
+       ],
+       [
+        "Primary 2 Dedication"
+       ],
+       [
+        "Primary 2 Empathy"
+       ],
+       [
+        "Primary 2 Faith"
+       ],
+       [
+        "Primary 2 Generosity"
+       ],
+       [
+        "Primary 2 Grace"
+       ],
+       [
+        "Primary 2 Harmony"
+       ],
+       [
+        "Primary 2 Honesty"
+       ],
+       [
+        "Primary 2 Hope"
+       ],
+       [
+        "Primary 2 Integrity"
+       ],
+       [
+        "Primary 2 Joy"
+       ],
+       [
+        "Primary 2 Kindness"
+       ],
+       [
+        "Primary 2 Love"
+       ],
+       [
+        "Primary 2 Loyalty"
+       ],
+       [
+        "Primary 2 Patience"
+       ],
+       [
+        "Primary 2 Peace"
+       ],
+       [
+        "Primary 2 Respect"
+       ],
+       [
+        "Primary 2 Responsibility"
+       ],
+       [
+        "Primary 2 Wisdom"
+       ],
+       [
+        "Primary 2 Zeal"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "e5dd8820-b3c9-49eb-9308-343ae6587365",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "description"
+      ]
+     ],
+     "name": "Description",
+     "slug": "description"
+    }
+   ]
+  },
+  "89": {
+   "archived": false,
+   "database_id": 3,
+   "collection_id": 15,
+   "database_name": "BBS Prod",
+   "name": "P3-6 Grade",
+   "type": "question",
+   "query_summary": "SQL: SELECT * FROM view_p3_6_mark vpm WHERE vpm.programme ILIKE '%primary%' [[AND vpm.ay IN ({{academic_year}})]] [[AND vpm.programme IN ({{programme}})]] [[AND vpm.level IN ({{level}})]] [[AND vpm.subject IN ({{subject}})]] [[AND vpm.classroom IN ({{classroom}})]] [[AND lower(vpm.student) ilike lower(co\u00e2\u20ac\u00a6",
+   "collection_path": "Base Data/SUBJECT",
+   "id": 89,
+   "display": "table",
+   "template_tags": {
+    "academic_year": {
+     "required": true,
+     "type": "text",
+     "name": "academic_year",
+     "id": "4f0b037b-9201-4b5b-a890-583bee7f6d40",
+     "display-name": "Academic Year",
+     "default": [
+      "2024/2025"
+     ]
+    },
+    "programme": {
+     "required": true,
+     "type": "text",
+     "name": "programme",
+     "id": "b8c7a007-3979-4a33-81d7-588c1bf2aceb",
+     "display-name": "Programme",
+     "default": [
+      "Pantai Indah Kapuk Primary"
+     ]
+    },
+    "level": {
+     "required": true,
+     "type": "text",
+     "name": "level",
+     "id": "c1a23fde-460b-4a07-be51-4cca5bf075bf",
+     "display-name": "Level",
+     "default": [
+      "Primary 3"
+     ]
+    },
+    "subject": {
+     "default": null,
+     "type": "text",
+     "name": "subject",
+     "id": "61cce1f0-d8d5-4646-b5ac-e8f41358edd5",
+     "display-name": "Subject",
+     "required": false
+    },
+    "classroom": {
+     "id": "d4b24582-2ae9-4c9f-b377-095d60b83957",
+     "type": "text",
+     "name": "classroom",
+     "display-name": "Classroom"
+    },
+    "min_score": {
+     "default": null,
+     "type": "number",
+     "name": "min_score",
+     "id": "271b27fb-6f7a-47cc-8d50-f9a0ff7d940e",
+     "display-name": "Min Score",
+     "widget-type": null
+    },
+    "max_score": {
+     "default": null,
+     "type": "number",
+     "name": "max_score",
+     "id": "c6e8eff1-c6a0-4136-8c9e-60f4db7a2c54",
+     "display-name": "Max Score",
+     "widget-type": null
+    },
+    "student": {
+     "id": "b955a04f-3ee2-4bf1-b643-a6ef2bbfc97b",
+     "type": "text",
+     "name": "student",
+     "display-name": "Student"
+    }
+   },
+   "parameters": [
+    {
+     "slug": "academic_year",
+     "values_query_type": "list",
+     "default": [
+      "2024/2025"
+     ],
+     "name": "Academic Year",
+     "type": "category",
+     "values_source_type": "card",
+     "id": "4f0b037b-9201-4b5b-a890-583bee7f6d40",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "academic_year"
+      ]
+     ],
+     "values_source_config": {
+      "card_id": 87,
+      "value_field": [
+       "field",
+       "academic_year",
+       {
+        "base-type": "type/Text"
+       }
+      ]
+     },
+     "required": true
+    },
+    {
+     "slug": "programme",
+     "values_query_type": "list",
+     "default": [
+      "Pantai Indah Kapuk Primary"
+     ],
+     "name": "Programme",
+     "type": "category",
+     "values_source_type": "card",
+     "id": "b8c7a007-3979-4a33-81d7-588c1bf2aceb",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "programme"
+      ]
+     ],
+     "values_source_config": {
+      "card_id": 87,
+      "value_field": [
+       "field",
+       "programme",
+       {
+        "base-type": "type/Text"
+       }
+      ]
+     },
+     "required": true
+    },
+    {
+     "slug": "level",
+     "values_query_type": "list",
+     "default": [
+      "Primary 3"
+     ],
+     "name": "Level",
+     "type": "category",
+     "values_source_type": "static-list",
+     "id": "c1a23fde-460b-4a07-be51-4cca5bf075bf",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "level"
+      ]
+     ],
+     "values_source_config": {
+      "values": [
+       [
+        "Primary 3"
+       ],
+       [
+        "Primary 4"
+       ],
+       [
+        "Primary 5"
+       ],
+       [
+        "Primary 6"
+       ]
+      ]
+     },
+     "required": true
+    },
+    {
+     "slug": "subject",
+     "values_query_type": "list",
+     "name": "Subject",
+     "type": "category",
+     "values_source_type": "static-list",
+     "id": "61cce1f0-d8d5-4646-b5ac-e8f41358edd5",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "subject"
+      ]
+     ],
+     "values_source_config": {
+      "values": [
+       [
+        "Arts & Crafts"
+       ],
+       [
+        "Bahasa Indonesia"
+       ],
+       [
+        "Bahasa Indonesia Special"
+       ],
+       [
+        "Character First"
+       ],
+       [
+        "Chinese Foundation"
+       ],
+       [
+        "Chinese (Level 1)"
+       ],
+       [
+        "Chinese (Level 2)"
+       ],
+       [
+        "Chinese (Level 3)"
+       ],
+       [
+        "Chinese (Level 4)"
+       ],
+       [
+        "Chinese (Level 5)"
+       ],
+       [
+        "Chinese (Level 6)"
+       ],
+       [
+        "Chinese Special Programme (Level 3)"
+       ],
+       [
+        "Chinese Special Programme (Level 4)"
+       ],
+       [
+        "Chinese Special Programme (Level 5)"
+       ],
+       [
+        "Chinese Special Programme (Level 6)"
+       ],
+       [
+        "Computer Science"
+       ],
+       [
+        "English Language"
+       ],
+       [
+        "Faith Builder"
+       ],
+       [
+        "Indonesian Studies"
+       ],
+       [
+        "Life Skills"
+       ],
+       [
+        "Mathematics"
+       ],
+       [
+        "Mathematics Foundation"
+       ],
+       [
+        "Music"
+       ],
+       [
+        "Music (Cello)"
+       ],
+       [
+        "Music (Choir)"
+       ],
+       [
+        "Music (Clarinet)"
+       ],
+       [
+        "Music (Di Zi)"
+       ],
+       [
+        "Music (Erhu)"
+       ],
+       [
+        "Music (Flute)"
+       ],
+       [
+        "Music (Guitar)"
+       ],
+       [
+        "Music (Gu Zheng)"
+       ],
+       [
+        "Music (Pipa)"
+       ],
+       [
+        "Music (Saxophone)"
+       ],
+       [
+        "Music (Trumpet)"
+       ],
+       [
+        "Music (Viola)"
+       ],
+       [
+        "Music (Violin)"
+       ],
+       [
+        "Music (Yang Qin)"
+       ],
+       [
+        "Music (Zhong Ruan)"
+       ],
+       [
+        "Pendidikan Pancasila dan Kewarganegaraan"
+       ],
+       [
+        "Physical Education"
+       ],
+       [
+        "Project"
+       ],
+       [
+        "Science"
+       ]
+      ]
+     },
+     "required": false
+    },
+    {
+     "id": "d4b24582-2ae9-4c9f-b377-095d60b83957",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "classroom"
+      ]
+     ],
+     "name": "Classroom",
+     "slug": "classroom",
+     "values_query_type": "list",
+     "values_source_type": "static-list",
+     "values_source_config": {
+      "values": [
+       [
+        "Primary 1 Charity"
+       ],
+       [
+        "Primary 1 Compassion"
+       ],
+       [
+        "Primary 1 Dedication"
+       ],
+       [
+        "Primary 1 Diligence"
+       ],
+       [
+        "Primary 1 Enthusiasm"
+       ],
+       [
+        "Primary 1 Faith"
+       ],
+       [
+        "Primary 1 Grace"
+       ],
+       [
+        "Primary 1 Honesty"
+       ],
+       [
+        "Primary 1 Hope"
+       ],
+       [
+        "Primary 1 Inspiration"
+       ],
+       [
+        "Primary 1 Integrity"
+       ],
+       [
+        "Primary 1 Joy"
+       ],
+       [
+        "Primary 1 Kindness"
+       ],
+       [
+        "Primary 1 Love"
+       ],
+       [
+        "Primary 1 Obedience"
+       ],
+       [
+        "Primary 1 Passion"
+       ],
+       [
+        "Primary 1 Patience"
+       ],
+       [
+        "Primary 1 Peace"
+       ],
+       [
+        "Primary 1 Prudence"
+       ],
+       [
+        "Primary 1 Respect"
+       ],
+       [
+        "Primary 1 Teamwork"
+       ],
+       [
+        "Primary 1 Teamwork"
+       ],
+       [
+        "Primary 1 Tolerance"
+       ],
+       [
+        "Primary 1 Trustworthy"
+       ],
+       [
+        "Primary 1 Unity"
+       ],
+       [
+        "Primary 1 Wisdom"
+       ],
+       [
+        "Primary 2 Charity"
+       ],
+       [
+        "Primary 2 Compassion"
+       ],
+       [
+        "Primary 2 Courage"
+       ],
+       [
+        "Primary 2 Dedication"
+       ],
+       [
+        "Primary 2 Empathy"
+       ],
+       [
+        "Primary 2 Faith"
+       ],
+       [
+        "Primary 2 Generosity"
+       ],
+       [
+        "Primary 2 Grace"
+       ],
+       [
+        "Primary 2 Harmony"
+       ],
+       [
+        "Primary 2 Honesty"
+       ],
+       [
+        "Primary 2 Hope"
+       ],
+       [
+        "Primary 2 Integrity"
+       ],
+       [
+        "Primary 2 Joy"
+       ],
+       [
+        "Primary 2 Kindness"
+       ],
+       [
+        "Primary 2 Love"
+       ],
+       [
+        "Primary 2 Loyalty"
+       ],
+       [
+        "Primary 2 Patience"
+       ],
+       [
+        "Primary 2 Peace"
+       ],
+       [
+        "Primary 2 Respect"
+       ],
+       [
+        "Primary 2 Responsibility"
+       ],
+       [
+        "Primary 2 Wisdom"
+       ],
+       [
+        "Primary 2 Zeal"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "271b27fb-6f7a-47cc-8d50-f9a0ff7d940e",
+     "type": "number/=",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "min_score"
+      ]
+     ],
+     "name": "Min Score",
+     "slug": "min_score"
+    },
+    {
+     "id": "c6e8eff1-c6a0-4136-8c9e-60f4db7a2c54",
+     "type": "number/=",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "max_score"
+      ]
+     ],
+     "name": "Max Score",
+     "slug": "max_score"
+    },
+    {
+     "id": "b955a04f-3ee2-4bf1-b643-a6ef2bbfc97b",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "student"
+      ]
+     ],
+     "name": "Student",
+     "slug": "student"
+    }
+   ]
+  },
+  "123": {
+   "archived": false,
+   "database_id": 2,
+   "collection_id": 11,
+   "database_name": "BBS Analytics",
+   "name": "Component 5 Years Campus (Chart)",
+   "type": "question",
+   "query_summary": "SQL: with data as ( SELECT academic_year_id, academic_year, programme, percentile_disc(0.25) WITHIN GROUP (ORDER BY score) FILTER (WHERE score > -1) AS pd25, percentile_disc(0.50) WITHIN GROUP (ORDER BY score) FILTER (WHERE score > -1) AS pd50, percentile_disc(0.75) WITHIN GROUP (ORDER BY score) FILTER (\u00e2\u20ac\u00a6",
+   "collection_path": "Base Data",
+   "id": 123,
+   "display": "bar",
+   "template_tags": {
+    "subject": {
+     "default": [
+      "Bahasa Indonesia"
+     ],
+     "type": "text",
+     "name": "subject",
+     "id": "123d28ac-22cb-4648-bfa0-eb449288cce8",
+     "display-name": "Subject",
+     "required": true
+    },
+    "level": {
+     "default": [
+      "Primary 3"
+     ],
+     "type": "text",
+     "name": "level",
+     "id": "ed5f9da4-3602-42fc-bbc0-de50abe1b94d",
+     "display-name": "Level",
+     "required": true
+    },
+    "component": {
+     "default": [
+      "CAT 1"
+     ],
+     "type": "text",
+     "name": "component",
+     "id": "b1a28005-138b-452c-9a78-87f8173987c1",
+     "display-name": "Component",
+     "required": true
+    },
+    "academic_year": {
+     "widget-type": null,
+     "type": "number",
+     "name": "academic_year",
+     "id": "d524f80d-573c-4652-8fbd-a9f29bc66f0b",
+     "display-name": "Academic Year",
+     "default": [
+      "25"
+     ],
+     "required": true
+    },
+    "programme": {
+     "required": true,
+     "type": "text",
+     "name": "programme",
+     "id": "9c0f9029-19a5-40d4-92ac-6f67f5ebc8bf",
+     "display-name": "Programme",
+     "default": [
+      "Pantai Indah Kapuk Primary"
+     ]
+    }
+   },
+   "parameters": [
+    {
+     "slug": "subject",
+     "values_query_type": "list",
+     "default": [
+      "Bahasa Indonesia"
+     ],
+     "name": "Subject",
+     "type": "category",
+     "values_source_type": "card",
+     "id": "123d28ac-22cb-4648-bfa0-eb449288cce8",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "subject"
+      ]
+     ],
+     "values_source_config": {
+      "card_id": 68,
+      "value_field": [
+       "field",
+       "subject",
+       {
+        "base-type": "type/Text"
+       }
+      ]
+     },
+     "required": true
+    },
+    {
+     "slug": "level",
+     "values_query_type": "list",
+     "default": [
+      "Primary 3"
+     ],
+     "name": "Level",
+     "type": "category",
+     "values_source_type": "static-list",
+     "id": "ed5f9da4-3602-42fc-bbc0-de50abe1b94d",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "level"
+      ]
+     ],
+     "values_source_config": {
+      "values": [
+       "Primary 1",
+       "Primary 2",
+       "Primary 3",
+       "Primary 4",
+       "Primary 5",
+       "Primary 6"
+      ]
+     },
+     "required": true
+    },
+    {
+     "slug": "component",
+     "values_query_type": "list",
+     "default": [
+      "CAT 1"
+     ],
+     "name": "Component",
+     "type": "category",
+     "values_source_type": "static-list",
+     "id": "b1a28005-138b-452c-9a78-87f8173987c1",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "component"
+      ]
+     ],
+     "values_source_config": {
+      "values": [
+       [
+        "CA 1"
+       ],
+       [
+        "CA 2"
+       ],
+       [
+        "CAT 1"
+       ],
+       [
+        "CAT 2"
+       ],
+       [
+        "CAT 3"
+       ],
+       [
+        "CAT 4"
+       ],
+       [
+        "FYA"
+       ],
+       [
+        "FYE"
+       ],
+       [
+        "MYE"
+       ],
+       [
+        "TT 1"
+       ],
+       [
+        "TT 2"
+       ],
+       [
+        "TT 3"
+       ],
+       [
+        "TT 4"
+       ],
+       [
+        "TT 5"
+       ],
+       [
+        "TT 6"
+       ],
+       [
+        "TT 7"
+       ],
+       [
+        "TT 8"
+       ],
+       [
+        "TT 9"
+       ],
+       [
+        "TT 10"
+       ],
+       [
+        "TT AVG T1"
+       ],
+       [
+        "TT AVG T2"
+       ],
+       [
+        "TT AVG T3"
+       ],
+       [
+        "TT AVG T4"
+       ],
+       [
+        "WEIGHTED AVG SEM 1"
+       ],
+       [
+        "WEIGHTED AVG SEM 2"
+       ]
+      ]
+     },
+     "required": true
+    },
+    {
+     "slug": "academic_year",
+     "values_query_type": "list",
+     "default": [
+      "25"
+     ],
+     "name": "Academic Year",
+     "type": "number/=",
+     "values_source_type": "static-list",
+     "id": "d524f80d-573c-4652-8fbd-a9f29bc66f0b",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "academic_year"
+      ]
+     ],
+     "values_source_config": {
+      "values": [
+       [
+        "15",
+        "2014/2015"
+       ],
+       [
+        "16",
+        "2015/2016"
+       ],
+       [
+        "17",
+        "2016/2017"
+       ],
+       [
+        "18",
+        "2017/2018"
+       ],
+       [
+        "19",
+        "2018/2019"
+       ],
+       [
+        "20",
+        "2019/2020"
+       ],
+       [
+        "21",
+        "2020/2021"
+       ],
+       [
+        "22",
+        "2021/2022"
+       ],
+       [
+        "23",
+        "2022/2023"
+       ],
+       [
+        "24",
+        "2023/2024"
+       ],
+       [
+        "25",
+        "2024/2025"
+       ]
+      ]
+     },
+     "required": true
+    },
+    {
+     "slug": "programme",
+     "values_query_type": "list",
+     "default": [
+      "Pantai Indah Kapuk Primary"
+     ],
+     "name": "Programme",
+     "type": "category",
+     "values_source_type": "static-list",
+     "id": "9c0f9029-19a5-40d4-92ac-6f67f5ebc8bf",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "programme"
+      ]
+     ],
+     "values_source_config": {
+      "values": [
+       "Balikpapan Primary",
+       "Bandung Primary",
+       "Kebon Jeruk Primary",
+       "Malang Primary",
+       "Pantai Indah Kapuk Primary",
+       "Semarang Primary"
+      ]
+     },
+     "required": true
+    }
+   ]
+  },
+  "115": {
+   "archived": false,
+   "database_id": 2,
+   "collection_id": 15,
+   "database_name": "BBS Analytics",
+   "name": "Cohort Tracking - Subject",
+   "type": "question",
+   "query_summary": "SQL: WITH level_input AS ( SELECT {{level}} AS LEVEL, {{academic_year_id}} AS academic_year_id ), parsed AS ( SELECT CAST(split_part(LEVEL, ' ', 2) AS INTEGER) AS max_level, academic_year_id FROM level_input ), level_year_pairs AS ( SELECT generate_series(p.max_level, 1, -1) AS LEVEL, generate_series( p.\u00e2\u20ac\u00a6",
+   "collection_path": "Base Data/SUBJECT",
+   "id": 115,
+   "display": "area",
+   "template_tags": {
+    "academic_year_id": {
+     "widget-type": null,
+     "type": "number",
+     "name": "academic_year_id",
+     "id": "c8070c27-43d2-4a06-8061-2325f7fe7dfb",
+     "display-name": "Academic Year",
+     "default": [
+      "24"
+     ],
+     "required": true
+    },
+    "programme": {
+     "display-name": "Programme",
+     "type": "text",
+     "name": "programme",
+     "id": "dac7e870-4887-4ecc-8d17-530216b32f63",
+     "default": [
+      "Pantai Indah Kapuk Primary"
+     ]
+    },
+    "level": {
+     "default": [
+      "Primary 6"
+     ],
+     "type": "text",
+     "name": "level",
+     "id": "7f4f1cd8-c002-4fd8-b55f-a6ad2b67b040",
+     "display-name": "Level",
+     "required": true
+    },
+    "subject": {
+     "default": [
+      "English Language"
+     ],
+     "type": "text",
+     "name": "subject",
+     "id": "67126461-a4dd-4280-9ac4-a7a56d4c6acd",
+     "display-name": "Subject",
+     "required": true
+    },
+    "component": {
+     "default": [
+      "FYE"
+     ],
+     "type": "text",
+     "name": "component",
+     "id": "b2031c7a-f478-4921-b92e-fc07c5c59bc9",
+     "display-name": "Component",
+     "required": true
+    }
+   },
+   "parameters": [
+    {
+     "slug": "academic_year_id",
+     "values_query_type": "list",
+     "default": [
+      "24"
+     ],
+     "name": "Academic Year",
+     "type": "number/=",
+     "values_source_type": "static-list",
+     "id": "c8070c27-43d2-4a06-8061-2325f7fe7dfb",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "academic_year_id"
+      ]
+     ],
+     "values_source_config": {
+      "values": [
+       [
+        "15",
+        "2014/2015"
+       ],
+       [
+        "16",
+        "2015/2016"
+       ],
+       [
+        "17",
+        "2016/2017"
+       ],
+       [
+        "18",
+        "2017/2018"
+       ],
+       [
+        "19",
+        "2018/2019"
+       ],
+       [
+        "20",
+        "2019/2020"
+       ],
+       [
+        "21",
+        "2020/2021"
+       ],
+       [
+        "22",
+        "2021/2022"
+       ],
+       [
+        "23",
+        "2022/2023"
+       ],
+       [
+        "24",
+        "2023/2024"
+       ],
+       [
+        "25",
+        "2024/2025"
+       ]
+      ]
+     },
+     "required": true
+    },
+    {
+     "slug": "programme",
+     "values_query_type": "list",
+     "default": [
+      "Pantai Indah Kapuk Primary"
+     ],
+     "name": "Programme",
+     "type": "category",
+     "values_source_type": "static-list",
+     "id": "dac7e870-4887-4ecc-8d17-530216b32f63",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "programme"
+      ]
+     ],
+     "values_source_config": {
+      "values": [
+       "Balikpapan Primary",
+       "Bandung Primary",
+       "Kebon Jeruk Primary",
+       "Malang Primary",
+       "Pantai Indah Kapuk Primary",
+       "Semarang Primary"
+      ]
+     }
+    },
+    {
+     "slug": "level",
+     "values_query_type": "list",
+     "default": [
+      "Primary 6"
+     ],
+     "name": "Level",
+     "type": "category",
+     "values_source_type": "static-list",
+     "id": "7f4f1cd8-c002-4fd8-b55f-a6ad2b67b040",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "level"
+      ]
+     ],
+     "values_source_config": {
+      "values": [
+       "Primary 1",
+       "Primary 2",
+       "Primary 3",
+       "Primary 4",
+       "Primary 5",
+       "Primary 6"
+      ]
+     },
+     "required": true
+    },
+    {
+     "slug": "subject",
+     "values_query_type": "list",
+     "default": [
+      "English Language"
+     ],
+     "name": "Subject",
+     "type": "category",
+     "values_source_type": "static-list",
+     "id": "67126461-a4dd-4280-9ac4-a7a56d4c6acd",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "subject"
+      ]
+     ],
+     "values_source_config": {
+      "values": [
+       [
+        "Arts & Crafts"
+       ],
+       [
+        "Bahasa Indonesia"
+       ],
+       [
+        "Bahasa Indonesia Special"
+       ],
+       [
+        "Chapel"
+       ],
+       [
+        "Character First"
+       ],
+       [
+        "Chinese Foundation"
+       ],
+       [
+        "Chinese Language (Level 2S)"
+       ],
+       [
+        "Chinese Language (Level 3S)"
+       ],
+       [
+        "Chinese Language (Level 4S)"
+       ],
+       [
+        "Chinese Language (Level 5S)"
+       ],
+       [
+        "Chinese Language (Level 6S)"
+       ],
+       [
+        "Chinese (Level 1)"
+       ],
+       [
+        "Chinese (Level 2)"
+       ],
+       [
+        "Chinese (Level 3)"
+       ],
+       [
+        "Chinese (Level 4)"
+       ],
+       [
+        "Chinese (Level 5)"
+       ],
+       [
+        "Chinese (Level 6)"
+       ],
+       [
+        "Chinese Special Programme (Level 3)"
+       ],
+       [
+        "Chinese Special Programme (Level 4)"
+       ],
+       [
+        "Chinese Special Programme (Level 5)"
+       ],
+       [
+        "Chinese Special Programme (Level 6)"
+       ],
+       [
+        "Computer Science"
+       ],
+       [
+        "English Language"
+       ],
+       [
+        "English Paper 1"
+       ],
+       [
+        "English Paper 2"
+       ],
+       [
+        "Faith Builder"
+       ],
+       [
+        "Health Education"
+       ],
+       [
+        "Indonesian Studies"
+       ],
+       [
+        "Life Skills"
+       ],
+       [
+        "Mathematics"
+       ],
+       [
+        "Mathematics Foundation"
+       ],
+       [
+        "Music"
+       ],
+       [
+        "Music (Cello)"
+       ],
+       [
+        "Music (Chimes)"
+       ],
+       [
+        "Music (Choir)"
+       ],
+       [
+        "Music (Clarinet)"
+       ],
+       [
+        "Music (Dizi)"
+       ],
+       [
+        "Music (Di Zi)"
+       ],
+       [
+        "Music (Erhu)"
+       ],
+       [
+        "Music (Flute)"
+       ],
+       [
+        "Music(guitar)"
+       ],
+       [
+        "Music (Guitar)"
+       ],
+       [
+        "Music (Gu Zheng)"
+       ],
+       [
+        "Music(Hu Lu Shi)"
+       ],
+       [
+        "Music (Pipa)"
+       ],
+       [
+        "Music (Saxophone)"
+       ],
+       [
+        "Music (Trumpet)"
+       ],
+       [
+        "Music (Viola)"
+       ],
+       [
+        "Music (Violin)"
+       ],
+       [
+        "Music (Yang Qin)"
+       ],
+       [
+        "Music (Zhong Ruan)"
+       ],
+       [
+        "PAL"
+       ],
+       [
+        "Pendidikan Pancasila dan Kewarganegaraan"
+       ],
+       [
+        "Physical Education"
+       ],
+       [
+        "Project"
+       ],
+       [
+        "Science"
+       ]
+      ]
+     },
+     "required": true
+    },
+    {
+     "slug": "component",
+     "values_query_type": "list",
+     "default": [
+      "FYE"
+     ],
+     "name": "Component",
+     "type": "category",
+     "values_source_type": "card",
+     "id": "b2031c7a-f478-4921-b92e-fc07c5c59bc9",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "component"
+      ]
+     ],
+     "values_source_config": {
+      "card_id": 43,
+      "value_field": [
+       "field",
+       "component",
+       {
+        "base-type": "type/Text"
+       }
+      ]
+     },
+     "required": true
+    }
+   ]
+  },
+  "127": {
+   "archived": false,
+   "database_id": 2,
+   "collection_id": 15,
+   "database_name": "BBS Analytics",
+   "name": "Cohort Tracking - Chinese",
+   "type": "question",
+   "query_summary": "SQL: WITH level_input AS ( SELECT {{level}} AS LEVEL, {{academic_year_id}} AS academic_year_id ), parsed AS ( SELECT CAST(split_part(LEVEL, ' ', 2) AS INTEGER) AS max_level, academic_year_id FROM level_input ), level_year_pairs AS ( SELECT generate_series(p.max_level, 1, -1) AS LEVEL, generate_series( p.\u00e2\u20ac\u00a6",
+   "collection_path": "Base Data/SUBJECT",
+   "id": 127,
+   "display": "area",
+   "template_tags": {
+    "academic_year_id": {
+     "widget-type": null,
+     "type": "number",
+     "name": "academic_year_id",
+     "id": "c8070c27-43d2-4a06-8061-2325f7fe7dfb",
+     "display-name": "Academic Year",
+     "default": [
+      "24"
+     ],
+     "required": true
+    },
+    "programme": {
+     "display-name": "Programme",
+     "type": "text",
+     "name": "programme",
+     "id": "dac7e870-4887-4ecc-8d17-530216b32f63",
+     "default": [
+      "Pantai Indah Kapuk Primary"
+     ]
+    },
+    "level": {
+     "default": [
+      "Primary 6"
+     ],
+     "type": "text",
+     "name": "level",
+     "id": "7f4f1cd8-c002-4fd8-b55f-a6ad2b67b040",
+     "display-name": "Level",
+     "required": true
+    },
+    "component": {
+     "default": [
+      "CAT 3"
+     ],
+     "type": "text",
+     "name": "component",
+     "id": "b2031c7a-f478-4921-b92e-fc07c5c59bc9",
+     "display-name": "Component",
+     "required": true
+    }
+   },
+   "parameters": [
+    {
+     "slug": "academic_year_id",
+     "values_query_type": "list",
+     "default": [
+      "24"
+     ],
+     "name": "Academic Year",
+     "type": "number/=",
+     "values_source_type": "static-list",
+     "id": "c8070c27-43d2-4a06-8061-2325f7fe7dfb",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "academic_year_id"
+      ]
+     ],
+     "values_source_config": {
+      "values": [
+       [
+        "15",
+        "2014/2015"
+       ],
+       [
+        "16",
+        "2015/2016"
+       ],
+       [
+        "17",
+        "2016/2017"
+       ],
+       [
+        "18",
+        "2017/2018"
+       ],
+       [
+        "19",
+        "2018/2019"
+       ],
+       [
+        "20",
+        "2019/2020"
+       ],
+       [
+        "21",
+        "2020/2021"
+       ],
+       [
+        "22",
+        "2021/2022"
+       ],
+       [
+        "23",
+        "2022/2023"
+       ],
+       [
+        "24",
+        "2023/2024"
+       ],
+       [
+        "25",
+        "2024/2025"
+       ]
+      ]
+     },
+     "required": true
+    },
+    {
+     "slug": "programme",
+     "values_query_type": "list",
+     "default": [
+      "Pantai Indah Kapuk Primary"
+     ],
+     "name": "Programme",
+     "type": "category",
+     "values_source_type": "static-list",
+     "id": "dac7e870-4887-4ecc-8d17-530216b32f63",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "programme"
+      ]
+     ],
+     "values_source_config": {
+      "values": [
+       "Balikpapan Primary",
+       "Bandung Primary",
+       "Kebon Jeruk Primary",
+       "Malang Primary",
+       "Pantai Indah Kapuk Primary",
+       "Semarang Primary"
+      ]
+     }
+    },
+    {
+     "slug": "level",
+     "values_query_type": "list",
+     "default": [
+      "Primary 6"
+     ],
+     "name": "Level",
+     "type": "category",
+     "values_source_type": "static-list",
+     "id": "7f4f1cd8-c002-4fd8-b55f-a6ad2b67b040",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "level"
+      ]
+     ],
+     "values_source_config": {
+      "values": [
+       "Primary 1",
+       "Primary 2",
+       "Primary 3",
+       "Primary 4",
+       "Primary 5",
+       "Primary 6"
+      ]
+     },
+     "required": true
+    },
+    {
+     "slug": "component",
+     "values_query_type": "list",
+     "default": [
+      "CAT 3"
+     ],
+     "name": "Component",
+     "type": "category",
+     "values_source_type": "static-list",
+     "id": "b2031c7a-f478-4921-b92e-fc07c5c59bc9",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "component"
+      ]
+     ],
+     "values_source_config": {
+      "values": [
+       [
+        "CA 1"
+       ],
+       [
+        "CA 2"
+       ],
+       [
+        "CAT 1"
+       ],
+       [
+        "CAT 2"
+       ],
+       [
+        "CAT 3"
+       ],
+       [
+        "CAT 4"
+       ],
+       [
+        "FYE"
+       ],
+       [
+        "MYE"
+       ],
+       [
+        "FYA"
+       ],
+       [
+        "TT 1"
+       ],
+       [
+        "TT 2"
+       ],
+       [
+        "TT 3"
+       ],
+       [
+        "TT 4"
+       ],
+       [
+        "TT 5"
+       ],
+       [
+        "TT 6"
+       ],
+       [
+        "TT 7"
+       ],
+       [
+        "TT 8"
+       ],
+       [
+        "TT 9"
+       ],
+       [
+        "TT 10"
+       ],
+       [
+        "TT AVG T1"
+       ],
+       [
+        "TT AVG T2"
+       ],
+       [
+        "TT AVG T3"
+       ],
+       [
+        "TT AVG T4"
+       ]
+      ]
+     },
+     "required": true
+    }
+   ]
+  },
+  "155": {
+   "archived": false,
+   "database_id": 2,
+   "collection_id": 14,
+   "database_name": "BBS Analytics",
+   "name": "score_student_primary_weighted",
+   "type": "question",
+   "query_summary": "SQL: select * from aisb_grade_cat_s agc where programme ilike '%primary%' and score > 0 [[AND agc.academic_year IN ({{academic_year}})]] [[AND lower(agc.student) like lower(concat('%',{{student}},'%'))]] [[AND agc.component IN ({{component}})]] [[AND agc.programme IN ({{programme}})]] [[AND agc.level IN \u00e2\u20ac\u00a6",
+   "collection_path": "Base Data/WEIGHTED",
+   "id": 155,
+   "display": "table",
+   "template_tags": {
+    "academic_year": {
+     "id": "59e29f9d-d31b-4d10-8545-8b8e5ec3f2ed",
+     "type": "text",
+     "name": "academic_year",
+     "display-name": "Academic Year"
+    },
+    "component": {
+     "id": "b7dca05e-6441-45a0-a011-984173dbd3f5",
+     "type": "text",
+     "name": "component",
+     "display-name": "Component"
+    },
+    "programme": {
+     "id": "4f6fe419-7cdd-45ff-b55c-c82913f853ab",
+     "type": "text",
+     "name": "programme",
+     "display-name": "Programme"
+    },
+    "level": {
+     "id": "e938b42c-2c7d-4967-96a5-30403cf247f5",
+     "type": "text",
+     "name": "level",
+     "display-name": "Level"
+    },
+    "classroom": {
+     "id": "0e4cbaf9-d911-4669-9263-717bec0d696d",
+     "type": "text",
+     "name": "classroom",
+     "display-name": "Classroom"
+    },
+    "min_score": {
+     "id": "701f6034-c7b5-47db-b5c2-372985de1d39",
+     "type": "text",
+     "name": "min_score",
+     "display-name": "Min Score"
+    },
+    "max_score": {
+     "id": "130b2ecd-69eb-4bfa-82e2-6b59b03b2cd5",
+     "type": "text",
+     "name": "max_score",
+     "display-name": "Max Score"
+    },
+    "student": {
+     "id": "f1bd734d-2cc2-44e0-a71d-f41840f5492a",
+     "type": "text",
+     "name": "student",
+     "display-name": "Student"
+    }
+   },
+   "parameters": [
+    {
+     "id": "59e29f9d-d31b-4d10-8545-8b8e5ec3f2ed",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "academic_year"
+      ]
+     ],
+     "name": "Academic Year",
+     "slug": "academic_year"
+    },
+    {
+     "id": "b7dca05e-6441-45a0-a011-984173dbd3f5",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "component"
+      ]
+     ],
+     "name": "Component",
+     "slug": "component"
+    },
+    {
+     "id": "4f6fe419-7cdd-45ff-b55c-c82913f853ab",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "programme"
+      ]
+     ],
+     "name": "Programme",
+     "slug": "programme"
+    },
+    {
+     "id": "e938b42c-2c7d-4967-96a5-30403cf247f5",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "level"
+      ]
+     ],
+     "name": "Level",
+     "slug": "level"
+    },
+    {
+     "id": "0e4cbaf9-d911-4669-9263-717bec0d696d",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "classroom"
+      ]
+     ],
+     "name": "Classroom",
+     "slug": "classroom"
+    },
+    {
+     "id": "701f6034-c7b5-47db-b5c2-372985de1d39",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "min_score"
+      ]
+     ],
+     "name": "Min Score",
+     "slug": "min_score"
+    },
+    {
+     "id": "130b2ecd-69eb-4bfa-82e2-6b59b03b2cd5",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "max_score"
+      ]
+     ],
+     "name": "Max Score",
+     "slug": "max_score"
+    },
+    {
+     "id": "f1bd734d-2cc2-44e0-a71d-f41840f5492a",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "student"
+      ]
+     ],
+     "name": "Student",
+     "slug": "student"
+    }
+   ]
+  },
+  "167": {
+   "archived": false,
+   "database_id": 2,
+   "collection_id": 14,
+   "database_name": "BBS Analytics",
+   "name": "cohort_tracking_weighted_student",
+   "type": "question",
+   "query_summary": "SQL: WITH level_input AS ( SELECT {{level}} AS level, RIGHT(split_part({{academic_year}}, '/', 2), 2)::INT AS academic_year_id ), parsed AS ( SELECT CAST(split_part(LEVEL, ' ', 2) AS INTEGER) AS max_level, academic_year_id FROM level_input ), level_year_pairs AS ( SELECT generate_series(p.max_level, 1, -\u00e2\u20ac\u00a6",
+   "collection_path": "Base Data/WEIGHTED",
+   "id": 167,
+   "display": "area",
+   "template_tags": {
+    "programme": {
+     "display-name": "Programme",
+     "type": "text",
+     "name": "programme",
+     "id": "dac7e870-4887-4ecc-8d17-530216b32f63",
+     "default": [
+      "Pantai Indah Kapuk Primary"
+     ]
+    },
+    "level": {
+     "default": [
+      "Primary 6"
+     ],
+     "type": "text",
+     "name": "level",
+     "id": "7f4f1cd8-c002-4fd8-b55f-a6ad2b67b040",
+     "display-name": "Level",
+     "required": true
+    },
+    "component": {
+     "default": [
+      "WEIGHTED AVG SEM 1"
+     ],
+     "type": "text",
+     "name": "component",
+     "id": "b2031c7a-f478-4921-b92e-fc07c5c59bc9",
+     "display-name": "Component",
+     "required": false
+    },
+    "student": {
+     "display-name": "Student",
+     "type": "text",
+     "name": "student",
+     "id": "c1c98683-725e-43b9-bf20-51e5c2986c69",
+     "default": "Abrielle Kelsie The"
+    },
+    "academic_year": {
+     "default": [
+      "2023/2024"
+     ],
+     "type": "text",
+     "name": "academic_year",
+     "id": "810bfd0b-3d36-4a7f-b419-525cdd9e9387",
+     "display-name": "Academic Year",
+     "required": true
+    }
+   },
+   "parameters": [
+    {
+     "slug": "programme",
+     "values_query_type": "list",
+     "default": [
+      "Pantai Indah Kapuk Primary"
+     ],
+     "name": "Programme",
+     "type": "category",
+     "values_source_type": "static-list",
+     "id": "dac7e870-4887-4ecc-8d17-530216b32f63",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "programme"
+      ]
+     ],
+     "values_source_config": {
+      "values": [
+       "Balikpapan Primary",
+       "Bandung Primary",
+       "Kebon Jeruk Primary",
+       "Malang Primary",
+       "Pantai Indah Kapuk Primary",
+       "Semarang Primary"
+      ]
+     }
+    },
+    {
+     "slug": "level",
+     "values_query_type": "list",
+     "default": [
+      "Primary 6"
+     ],
+     "name": "Level",
+     "type": "category",
+     "values_source_type": "static-list",
+     "id": "7f4f1cd8-c002-4fd8-b55f-a6ad2b67b040",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "level"
+      ]
+     ],
+     "values_source_config": {
+      "values": [
+       "Primary 1",
+       "Primary 2",
+       "Primary 3",
+       "Primary 4",
+       "Primary 5",
+       "Primary 6"
+      ]
+     },
+     "required": true
+    },
+    {
+     "slug": "component",
+     "values_query_type": "list",
+     "default": [
+      "WEIGHTED AVG SEM 1"
+     ],
+     "name": "Component",
+     "type": "category",
+     "values_source_type": "static-list",
+     "id": "b2031c7a-f478-4921-b92e-fc07c5c59bc9",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "component"
+      ]
+     ],
+     "values_source_config": {
+      "values": [
+       [
+        "WEIGHTED AVG SEM 1"
+       ],
+       [
+        "WEIGHTED AVG SEM 2"
+       ]
+      ]
+     },
+     "required": false
+    },
+    {
+     "id": "c1c98683-725e-43b9-bf20-51e5c2986c69",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "student"
+      ]
+     ],
+     "name": "Student",
+     "slug": "student",
+     "default": "Abrielle Kelsie The",
+     "values_query_type": "list"
+    },
+    {
+     "slug": "academic_year",
+     "values_query_type": "list",
+     "default": [
+      "2023/2024"
+     ],
+     "name": "Academic Year",
+     "type": "category",
+     "values_source_type": "static-list",
+     "id": "810bfd0b-3d36-4a7f-b419-525cdd9e9387",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "academic_year"
+      ]
+     ],
+     "values_source_config": {
+      "values": [
+       "2014/2015",
+       "2015/2016",
+       "2016/2017",
+       "2017/2018",
+       "2018/2019",
+       "2019/2020",
+       "2020/2021",
+       "2021/2022",
+       "2022/2023",
+       "2023/2024",
+       "2024/2025"
+      ]
+     },
+     "required": true
+    }
+   ]
+  },
+  "154": {
+   "archived": false,
+   "database_id": 2,
+   "collection_id": 14,
+   "database_name": "BBS Analytics",
+   "name": "score_classroom_primary_weighted",
+   "type": "question",
+   "query_summary": "SQL: SELECT *, concat (sc.total_score, ' of ', sc.total_std) as no_of_std FROM {{#137-score-by-classroom-weighted}} as sc WHERE sc.programme ILIKE '%primary%' AND sc.score_type = '-1' AND sc.b50 < 100 [[AND sc.academic_year IN ({{academic_year}})]] [[AND sc.component IN ({{component}})]] [[AND sc.program\u00e2\u20ac\u00a6",
+   "collection_path": "Base Data/WEIGHTED",
+   "id": 154,
+   "display": "table",
+   "template_tags": {
+    "academic_year": {
+     "id": "59e29f9d-d31b-4d10-8545-8b8e5ec3f2ed",
+     "type": "text",
+     "name": "academic_year",
+     "display-name": "Academic Year"
+    },
+    "component": {
+     "id": "b7dca05e-6441-45a0-a011-984173dbd3f5",
+     "type": "text",
+     "name": "component",
+     "display-name": "Component"
+    },
+    "programme": {
+     "id": "4f6fe419-7cdd-45ff-b55c-c82913f853ab",
+     "type": "text",
+     "name": "programme",
+     "display-name": "Programme"
+    },
+    "level": {
+     "id": "e938b42c-2c7d-4967-96a5-30403cf247f5",
+     "type": "text",
+     "name": "level",
+     "display-name": "Level"
+    },
+    "classroom": {
+     "id": "0e4cbaf9-d911-4669-9263-717bec0d696d",
+     "type": "text",
+     "name": "classroom",
+     "display-name": "Classroom"
+    },
+    "#137-score-by-classroom-weighted": {
+     "card-id": 137,
+     "type": "card",
+     "name": "#137-score-by-classroom-weighted",
+     "id": "2a4677db-94bb-4021-8025-3a984945e2e1",
+     "display-name": "#137 Score By Classroom Weighted"
+    }
+   },
+   "parameters": [
+    {
+     "id": "59e29f9d-d31b-4d10-8545-8b8e5ec3f2ed",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "academic_year"
+      ]
+     ],
+     "name": "Academic Year",
+     "slug": "academic_year"
+    },
+    {
+     "id": "b7dca05e-6441-45a0-a011-984173dbd3f5",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "component"
+      ]
+     ],
+     "name": "Component",
+     "slug": "component"
+    },
+    {
+     "id": "4f6fe419-7cdd-45ff-b55c-c82913f853ab",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "programme"
+      ]
+     ],
+     "name": "Programme",
+     "slug": "programme"
+    },
+    {
+     "id": "e938b42c-2c7d-4967-96a5-30403cf247f5",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "level"
+      ]
+     ],
+     "name": "Level",
+     "slug": "level"
+    },
+    {
+     "id": "0e4cbaf9-d911-4669-9263-717bec0d696d",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "classroom"
+      ]
+     ],
+     "name": "Classroom",
+     "slug": "classroom"
+    }
+   ]
+  },
+  "151": {
+   "archived": false,
+   "database_id": 2,
+   "collection_id": 14,
+   "database_name": "BBS Analytics",
+   "name": "score_level_primary_weighted",
+   "type": "question",
+   "query_summary": "SQL: SELECT *, concat (slw.total_score, ' of ', slw.total_std) as no_of_std FROM {{#138-score-by-level-weighted}} as slw WHERE slw.programme ILIKE '%primary%' AND slw.score_type = '-1' AND slw.b50 < 100 [[AND slw.academic_year = {{academic_year}}]] [[AND slw.component = {{component}}]] [[AND slw.programm\u00e2\u20ac\u00a6",
+   "collection_path": "Base Data/WEIGHTED",
+   "id": 151,
+   "display": "table",
+   "template_tags": {
+    "academic_year": {
+     "id": "4beca3b0-7b33-44ce-9a2c-8636bfd1fbaf",
+     "type": "text",
+     "name": "academic_year",
+     "display-name": "Academic Year"
+    },
+    "component": {
+     "id": "fb5dbc8d-6d1f-49c0-b4ea-ca517cf5964a",
+     "type": "text",
+     "name": "component",
+     "display-name": "Component"
+    },
+    "programme": {
+     "id": "0a87cd28-cb3b-430d-be46-cc454b6fa171",
+     "type": "text",
+     "name": "programme",
+     "display-name": "Programme"
+    },
+    "level": {
+     "id": "cc2dac40-2707-43f7-b7ed-2bce7e3d4cc8",
+     "type": "text",
+     "name": "level",
+     "display-name": "Level"
+    },
+    "#138-score-by-level-weighted": {
+     "card-id": 138,
+     "type": "card",
+     "name": "#138-score-by-level-weighted",
+     "id": "04066906-f673-4936-853e-cb1767967f1e",
+     "display-name": "#138 Score By Level Weighted"
+    }
+   },
+   "parameters": [
+    {
+     "id": "4beca3b0-7b33-44ce-9a2c-8636bfd1fbaf",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "academic_year"
+      ]
+     ],
+     "name": "Academic Year",
+     "slug": "academic_year"
+    },
+    {
+     "id": "fb5dbc8d-6d1f-49c0-b4ea-ca517cf5964a",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "component"
+      ]
+     ],
+     "name": "Component",
+     "slug": "component"
+    },
+    {
+     "id": "0a87cd28-cb3b-430d-be46-cc454b6fa171",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "programme"
+      ]
+     ],
+     "name": "Programme",
+     "slug": "programme"
+    },
+    {
+     "id": "cc2dac40-2707-43f7-b7ed-2bce7e3d4cc8",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "level"
+      ]
+     ],
+     "name": "Level",
+     "slug": "level"
+    }
+   ]
+  },
+  "156": {
+   "archived": false,
+   "database_id": 2,
+   "collection_id": 14,
+   "database_name": "BBS Analytics",
+   "name": "mark_dist_last_3_years_weighted",
+   "type": "question",
+   "query_summary": "SQL: WITH selected_year AS ( SELECT DISTINCT academic_year_id FROM aisb_grade_cat_level WHERE academic_year_id = {{academic_year}} ), aggregated AS ( SELECT programme, level, n20, n21_49, n50_54, n55_64, n65_74, n75_84, n85, total_score, min_score, max_score, mean_score, sd_score, pg, ROUND(pg::numeric /\u00e2\u20ac\u00a6",
+   "collection_path": "Base Data/WEIGHTED",
+   "id": 156,
+   "display": "table",
+   "template_tags": {
+    "academic_year": {
+     "required": true,
+     "name": "academic_year",
+     "type": "number",
+     "id": "747fee9f-1851-401b-9bcd-724a08a50d86",
+     "display-name": "Academic Year",
+     "default": [
+      "25"
+     ]
+    },
+    "programme": {
+     "required": false,
+     "type": "text",
+     "name": "programme",
+     "id": "9439088b-d9d1-483e-9dc7-8aab89e107f9",
+     "display-name": "Programme",
+     "default": [
+      "Pantai Indah Kapuk Primary"
+     ]
+    },
+    "component": {
+     "required": false,
+     "type": "text",
+     "name": "component",
+     "id": "0e7e3216-dd62-4ba9-b3e8-0df26b292704",
+     "display-name": "Component",
+     "default": [
+      "WEIGHTED AVG SEM 1"
+     ]
+    }
+   },
+   "parameters": [
+    {
+     "slug": "academic_year",
+     "values_query_type": "list",
+     "default": [
+      "25"
+     ],
+     "name": "Academic Year",
+     "type": "number/=",
+     "values_source_type": "static-list",
+     "id": "747fee9f-1851-401b-9bcd-724a08a50d86",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "academic_year"
+      ]
+     ],
+     "values_source_config": {
+      "values": [
+       [
+        "15",
+        "2014/2015"
+       ],
+       [
+        "16",
+        "2015/2016"
+       ],
+       [
+        "17",
+        "2016/2017"
+       ],
+       [
+        "18",
+        "2017/2018"
+       ],
+       [
+        "19",
+        "2018/2019"
+       ],
+       [
+        "20",
+        "2019/2020"
+       ],
+       [
+        "21",
+        "2020/2021"
+       ],
+       [
+        "22",
+        "2021/2022"
+       ],
+       [
+        "23",
+        "2022/2023"
+       ],
+       [
+        "24",
+        "2023/2024"
+       ],
+       [
+        "25",
+        "2024/2025"
+       ]
+      ]
+     },
+     "required": true
+    },
+    {
+     "slug": "programme",
+     "values_query_type": "list",
+     "default": [
+      "Pantai Indah Kapuk Primary"
+     ],
+     "name": "Programme",
+     "type": "category",
+     "values_source_type": "card",
+     "id": "9439088b-d9d1-483e-9dc7-8aab89e107f9",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "programme"
+      ]
+     ],
+     "values_source_config": {
+      "card_id": 66,
+      "value_field": [
+       "field",
+       "programme",
+       {
+        "base-type": "type/Text"
+       }
+      ]
+     },
+     "required": false
+    },
+    {
+     "slug": "component",
+     "values_query_type": "list",
+     "default": [
+      "WEIGHTED AVG SEM 1"
+     ],
+     "name": "Component",
+     "type": "category",
+     "values_source_type": "static-list",
+     "id": "0e7e3216-dd62-4ba9-b3e8-0df26b292704",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "component"
+      ]
+     ],
+     "values_source_config": {
+      "values": [
+       [
+        "WEIGHTED AVG SEM 1"
+       ],
+       [
+        "WEIGHTED AVG SEM 2"
+       ]
+      ]
+     },
+     "required": false
+    }
+   ]
+  },
+  "157": {
+   "archived": false,
+   "database_id": 2,
+   "collection_id": 14,
+   "database_name": "BBS Analytics",
+   "name": "cohort_tracking_weighted",
+   "type": "question",
+   "query_summary": "SQL: WITH level_input AS ( SELECT {{level}} AS level, {{academic_year_id}} AS academic_year_id ), parsed AS ( SELECT CAST(split_part(LEVEL, ' ', 2) AS INTEGER) AS max_level, academic_year_id FROM level_input ), level_year_pairs AS ( SELECT generate_series(p.max_level, 1, -1) AS LEVEL, generate_series( p.\u00e2\u20ac\u00a6",
+   "collection_path": "Base Data/WEIGHTED",
+   "id": 157,
+   "display": "area",
+   "template_tags": {
+    "academic_year_id": {
+     "widget-type": null,
+     "type": "number",
+     "name": "academic_year_id",
+     "id": "c8070c27-43d2-4a06-8061-2325f7fe7dfb",
+     "display-name": "Academic Year",
+     "default": [
+      "24"
+     ],
+     "required": true
+    },
+    "programme": {
+     "display-name": "Programme",
+     "type": "text",
+     "name": "programme",
+     "id": "dac7e870-4887-4ecc-8d17-530216b32f63",
+     "default": [
+      "Pantai Indah Kapuk Primary"
+     ]
+    },
+    "level": {
+     "default": [
+      "Primary 6"
+     ],
+     "type": "text",
+     "name": "level",
+     "id": "7f4f1cd8-c002-4fd8-b55f-a6ad2b67b040",
+     "display-name": "Level",
+     "required": true
+    },
+    "component": {
+     "default": [
+      "WEIGHTED AVG SEM 1"
+     ],
+     "type": "text",
+     "name": "component",
+     "id": "b2031c7a-f478-4921-b92e-fc07c5c59bc9",
+     "display-name": "Component",
+     "required": false
+    }
+   },
+   "parameters": [
+    {
+     "slug": "academic_year_id",
+     "values_query_type": "list",
+     "default": [
+      "24"
+     ],
+     "name": "Academic Year",
+     "type": "number/=",
+     "values_source_type": "static-list",
+     "id": "c8070c27-43d2-4a06-8061-2325f7fe7dfb",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "academic_year_id"
+      ]
+     ],
+     "values_source_config": {
+      "values": [
+       [
+        "15",
+        "2014/2015"
+       ],
+       [
+        "16",
+        "2015/2016"
+       ],
+       [
+        "17",
+        "2016/2017"
+       ],
+       [
+        "18",
+        "2017/2018"
+       ],
+       [
+        "19",
+        "2018/2019"
+       ],
+       [
+        "20",
+        "2019/2020"
+       ],
+       [
+        "21",
+        "2020/2021"
+       ],
+       [
+        "22",
+        "2021/2022"
+       ],
+       [
+        "23",
+        "2022/2023"
+       ],
+       [
+        "24",
+        "2023/2024"
+       ],
+       [
+        "25",
+        "2024/2025"
+       ]
+      ]
+     },
+     "required": true
+    },
+    {
+     "slug": "programme",
+     "values_query_type": "list",
+     "default": [
+      "Pantai Indah Kapuk Primary"
+     ],
+     "name": "Programme",
+     "type": "category",
+     "values_source_type": "static-list",
+     "id": "dac7e870-4887-4ecc-8d17-530216b32f63",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "programme"
+      ]
+     ],
+     "values_source_config": {
+      "values": [
+       "Balikpapan Primary",
+       "Bandung Primary",
+       "Kebon Jeruk Primary",
+       "Malang Primary",
+       "Pantai Indah Kapuk Primary",
+       "Semarang Primary"
+      ]
+     }
+    },
+    {
+     "slug": "level",
+     "values_query_type": "list",
+     "default": [
+      "Primary 6"
+     ],
+     "name": "Level",
+     "type": "category",
+     "values_source_type": "static-list",
+     "id": "7f4f1cd8-c002-4fd8-b55f-a6ad2b67b040",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "level"
+      ]
+     ],
+     "values_source_config": {
+      "values": [
+       "Primary 1",
+       "Primary 2",
+       "Primary 3",
+       "Primary 4",
+       "Primary 5",
+       "Primary 6"
+      ]
+     },
+     "required": true
+    },
+    {
+     "slug": "component",
+     "values_query_type": "list",
+     "default": [
+      "WEIGHTED AVG SEM 1"
+     ],
+     "name": "Component",
+     "type": "category",
+     "values_source_type": "static-list",
+     "id": "b2031c7a-f478-4921-b92e-fc07c5c59bc9",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "component"
+      ]
+     ],
+     "values_source_config": {
+      "values": [
+       [
+        "WEIGHTED AVG SEM 1"
+       ],
+       [
+        "WEIGHTED AVG SEM 2"
+       ]
+      ]
+     },
+     "required": false
+    }
+   ]
+  },
+  "158": {
+   "archived": false,
+   "database_id": 2,
+   "collection_id": 14,
+   "database_name": "BBS Analytics",
+   "name": "percentile_benchmark_weighted",
+   "type": "question",
+   "query_summary": "SQL: WITH selected_year AS ( SELECT DISTINCT academic_year_id FROM aisb_grade_cat_level_s WHERE academic_year_id = {{academic_year}} ), aggregated AS ( -- Current year data SELECT agcl.programme, agcl.level, agcl.pd25, agcl.pd50, agcl.pd75, agcl.total_score as \"Total Students\", 9 as sort_ord FROM aisb_gr\u00e2\u20ac\u00a6",
+   "collection_path": "Base Data/WEIGHTED",
+   "id": 158,
+   "display": "bar",
+   "template_tags": {
+    "academic_year": {
+     "default": [
+      "25"
+     ],
+     "type": "number",
+     "name": "academic_year",
+     "id": "9455839e-f617-4b9b-bae9-8a764b83503b",
+     "display-name": "Academic Year",
+     "required": true
+    },
+    "level": {
+     "required": true,
+     "type": "text",
+     "name": "level",
+     "id": "9b63ba43-9ed1-4d05-9baa-0f0868485978",
+     "display-name": "Level",
+     "default": [
+      "Primary 3"
+     ]
+    },
+    "component": {
+     "required": true,
+     "type": "text",
+     "name": "component",
+     "id": "880743c1-6773-4e22-8dba-1561aebe4252",
+     "display-name": "Component",
+     "default": [
+      "WEIGHTED AVG SEM 1"
+     ]
+    },
+    "programme": {
+     "id": "ee38bfd2-7e20-4bb6-8408-bf482ddad6e9",
+     "type": "text",
+     "name": "programme",
+     "display-name": "Programme"
+    }
+   },
+   "parameters": [
+    {
+     "slug": "academic_year",
+     "values_query_type": "list",
+     "default": [
+      "25"
+     ],
+     "name": "Academic Year",
+     "type": "number/=",
+     "values_source_type": "static-list",
+     "id": "9455839e-f617-4b9b-bae9-8a764b83503b",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "academic_year"
+      ]
+     ],
+     "values_source_config": {
+      "values": [
+       [
+        "15",
+        "2014/2015"
+       ],
+       [
+        "16",
+        "2015/2016"
+       ],
+       [
+        "17",
+        "2016/2017"
+       ],
+       [
+        "18",
+        "2017/2018"
+       ],
+       [
+        "19",
+        "2018/2019"
+       ],
+       [
+        "20",
+        "2019/2020"
+       ],
+       [
+        "21",
+        "2020/2021"
+       ],
+       [
+        "22",
+        "2021/2022"
+       ],
+       [
+        "23",
+        "2022/2023"
+       ],
+       [
+        "24",
+        "2023/2024"
+       ],
+       [
+        "25",
+        "2024/2025"
+       ]
+      ]
+     },
+     "required": true
+    },
+    {
+     "slug": "level",
+     "values_query_type": "list",
+     "default": [
+      "Primary 3"
+     ],
+     "name": "Level",
+     "type": "category",
+     "values_source_type": "card",
+     "id": "9b63ba43-9ed1-4d05-9baa-0f0868485978",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "level"
+      ]
+     ],
+     "values_source_config": {
+      "card_id": 66,
+      "value_field": [
+       "field",
+       "level",
+       {
+        "base-type": "type/Text"
+       }
+      ]
+     },
+     "required": true
+    },
+    {
+     "slug": "component",
+     "values_query_type": "list",
+     "default": [
+      "WEIGHTED AVG SEM 1"
+     ],
+     "name": "Component",
+     "type": "category",
+     "values_source_type": "static-list",
+     "id": "880743c1-6773-4e22-8dba-1561aebe4252",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "component"
+      ]
+     ],
+     "values_source_config": {
+      "values": [
+       [
+        "WEIGHTED AVG SEM 1"
+       ],
+       [
+        "WEIGHTED AVG SEM 2"
+       ]
+      ]
+     },
+     "required": true
+    },
+    {
+     "id": "ee38bfd2-7e20-4bb6-8408-bf482ddad6e9",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "programme"
+      ]
+     ],
+     "name": "Programme",
+     "slug": "programme"
+    }
+   ]
+  },
+  "159": {
+   "archived": false,
+   "database_id": 2,
+   "collection_id": 14,
+   "database_name": "BBS Analytics",
+   "name": "weighted_percentile_benchmark_xyears",
+   "type": "question",
+   "query_summary": "SQL: WITH selected_year AS ( SELECT DISTINCT academic_year_id FROM aisb_grade_cat_level_s WHERE academic_year_id = {{academic_year}} ), aggregated AS ( -- Last 3 years individual data SELECT agc.programme, agc.level, percentile_disc(0.25) WITHIN GROUP (ORDER BY agc.score) FILTER (WHERE agc.score > -1) AS\u00e2\u20ac\u00a6",
+   "collection_path": "Base Data/WEIGHTED",
+   "id": 159,
+   "display": "bar",
+   "template_tags": {
+    "academic_year": {
+     "widget-type": null,
+     "type": "number",
+     "name": "academic_year",
+     "id": "8c5378fa-a7aa-44c6-b72d-802cb560aa21",
+     "display-name": "Academic Year",
+     "default": [
+      "25"
+     ],
+     "required": true
+    },
+    "level": {
+     "default": [
+      "Primary 4"
+     ],
+     "type": "text",
+     "name": "level",
+     "id": "d9d3d9af-47ab-4cb6-98a7-ff5483bf9d02",
+     "display-name": "Level",
+     "required": true
+    },
+    "component": {
+     "default": [
+      "WEIGHTED AVG SEM 1"
+     ],
+     "type": "text",
+     "name": "component",
+     "id": "f46254d0-5200-4fe9-ba6c-bd8808938952",
+     "display-name": "Component",
+     "required": true
+    },
+    "years": {
+     "default": [
+      "3"
+     ],
+     "type": "number",
+     "name": "years",
+     "id": "a9e31208-b6d7-4635-9d27-41ea345fe034",
+     "display-name": "Years",
+     "required": true
+    },
+    "programme": {
+     "id": "354f280b-6a50-44a7-9755-3d259ee18ffd",
+     "type": "text",
+     "name": "programme",
+     "display-name": "Programme"
+    }
+   },
+   "parameters": [
+    {
+     "slug": "academic_year",
+     "values_query_type": "list",
+     "default": [
+      "25"
+     ],
+     "name": "Academic Year",
+     "type": "number/=",
+     "values_source_type": "static-list",
+     "id": "8c5378fa-a7aa-44c6-b72d-802cb560aa21",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "academic_year"
+      ]
+     ],
+     "values_source_config": {
+      "values": [
+       [
+        "15",
+        "2014/2015"
+       ],
+       [
+        "16",
+        "2015/2016"
+       ],
+       [
+        "17",
+        "2016/2017"
+       ],
+       [
+        "18",
+        "2017/2018"
+       ],
+       [
+        "19",
+        "2018/2019"
+       ],
+       [
+        "20",
+        "2019/2020"
+       ],
+       [
+        "21",
+        "2020/2021"
+       ],
+       [
+        "22",
+        "2021/2022"
+       ],
+       [
+        "23",
+        "2022/2023"
+       ],
+       [
+        "24",
+        "2023/2024"
+       ],
+       [
+        "25",
+        "2024/2025"
+       ]
+      ]
+     },
+     "required": true
+    },
+    {
+     "slug": "level",
+     "values_query_type": "list",
+     "default": [
+      "Primary 4"
+     ],
+     "name": "Level",
+     "type": "category",
+     "values_source_type": "static-list",
+     "id": "d9d3d9af-47ab-4cb6-98a7-ff5483bf9d02",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "level"
+      ]
+     ],
+     "values_source_config": {
+      "values": [
+       "Primary 1",
+       "Primary 2",
+       "Primary 3",
+       "Primary 4",
+       "Primary 5",
+       "Primary 6"
+      ]
+     },
+     "required": true
+    },
+    {
+     "slug": "component",
+     "values_query_type": "list",
+     "default": [
+      "WEIGHTED AVG SEM 1"
+     ],
+     "name": "Component",
+     "type": "category",
+     "values_source_type": "static-list",
+     "id": "f46254d0-5200-4fe9-ba6c-bd8808938952",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "component"
+      ]
+     ],
+     "values_source_config": {
+      "values": [
+       [
+        "WEIGHTED AVG SEM 1"
+       ],
+       [
+        "WEIGHTED AVG SEM 2"
+       ]
+      ]
+     },
+     "required": true
+    },
+    {
+     "slug": "years",
+     "values_query_type": "list",
+     "default": [
+      "3"
+     ],
+     "name": "Years",
+     "type": "number/=",
+     "values_source_type": "static-list",
+     "id": "a9e31208-b6d7-4635-9d27-41ea345fe034",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "years"
+      ]
+     ],
+     "values_source_config": {
+      "values": [
+       [
+        "3"
+       ],
+       [
+        "5"
+       ]
+      ]
+     },
+     "required": true
+    },
+    {
+     "id": "354f280b-6a50-44a7-9755-3d259ee18ffd",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "programme"
+      ]
+     ],
+     "name": "Programme",
+     "slug": "programme"
+    }
+   ]
+  },
+  "165": {
+   "archived": false,
+   "database_id": 2,
+   "collection_id": 14,
+   "database_name": "BBS Analytics",
+   "name": "weighted_5_years_campus",
+   "type": "question",
+   "query_summary": "SQL: with data as ( SELECT academic_year_id, academic_year, programme, percentile_disc(0.25) WITHIN GROUP (ORDER BY score) FILTER (WHERE score > -1) AS pd25, percentile_disc(0.50) WITHIN GROUP (ORDER BY score) FILTER (WHERE score > -1) AS pd50, percentile_disc(0.75) WITHIN GROUP (ORDER BY score) FILTER (\u00e2\u20ac\u00a6",
+   "collection_path": "Base Data/WEIGHTED",
+   "id": 165,
+   "display": "bar",
+   "template_tags": {
+    "level": {
+     "default": [
+      "Primary 3"
+     ],
+     "type": "text",
+     "name": "level",
+     "id": "ed5f9da4-3602-42fc-bbc0-de50abe1b94d",
+     "display-name": "Level",
+     "required": true
+    },
+    "component": {
+     "default": [
+      "WEIGHTED AVG SEM 1"
+     ],
+     "type": "text",
+     "name": "component",
+     "id": "b1a28005-138b-452c-9a78-87f8173987c1",
+     "display-name": "Component",
+     "required": true
+    },
+    "academic_year": {
+     "widget-type": null,
+     "type": "number",
+     "name": "academic_year",
+     "id": "d524f80d-573c-4652-8fbd-a9f29bc66f0b",
+     "display-name": "Academic Year",
+     "default": [
+      "25"
+     ],
+     "required": true
+    },
+    "programme": {
+     "required": true,
+     "type": "text",
+     "name": "programme",
+     "id": "9c0f9029-19a5-40d4-92ac-6f67f5ebc8bf",
+     "display-name": "Programme",
+     "default": [
+      "Pantai Indah Kapuk Primary"
+     ]
+    }
+   },
+   "parameters": [
+    {
+     "slug": "level",
+     "values_query_type": "list",
+     "default": [
+      "Primary 3"
+     ],
+     "name": "Level",
+     "type": "category",
+     "values_source_type": "static-list",
+     "id": "ed5f9da4-3602-42fc-bbc0-de50abe1b94d",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "level"
+      ]
+     ],
+     "values_source_config": {
+      "values": [
+       "Primary 1",
+       "Primary 2",
+       "Primary 3",
+       "Primary 4",
+       "Primary 5",
+       "Primary 6"
+      ]
+     },
+     "required": true
+    },
+    {
+     "slug": "component",
+     "values_query_type": "list",
+     "default": [
+      "WEIGHTED AVG SEM 1"
+     ],
+     "name": "Component",
+     "type": "category",
+     "values_source_type": "static-list",
+     "id": "b1a28005-138b-452c-9a78-87f8173987c1",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "component"
+      ]
+     ],
+     "values_source_config": {
+      "values": [
+       [
+        "WEIGHTED AVG SEM 1"
+       ],
+       [
+        "WEIGHTED AVG SEM 2"
+       ]
+      ]
+     },
+     "required": true
+    },
+    {
+     "slug": "academic_year",
+     "values_query_type": "list",
+     "default": [
+      "25"
+     ],
+     "name": "Academic Year",
+     "type": "number/=",
+     "values_source_type": "static-list",
+     "id": "d524f80d-573c-4652-8fbd-a9f29bc66f0b",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "academic_year"
+      ]
+     ],
+     "values_source_config": {
+      "values": [
+       [
+        "15",
+        "2014/2015"
+       ],
+       [
+        "16",
+        "2015/2016"
+       ],
+       [
+        "17",
+        "2016/2017"
+       ],
+       [
+        "18",
+        "2017/2018"
+       ],
+       [
+        "19",
+        "2018/2019"
+       ],
+       [
+        "20",
+        "2019/2020"
+       ],
+       [
+        "21",
+        "2020/2021"
+       ],
+       [
+        "22",
+        "2021/2022"
+       ],
+       [
+        "23",
+        "2022/2023"
+       ],
+       [
+        "24",
+        "2023/2024"
+       ],
+       [
+        "25",
+        "2024/2025"
+       ]
+      ]
+     },
+     "required": true
+    },
+    {
+     "slug": "programme",
+     "values_query_type": "list",
+     "default": [
+      "Pantai Indah Kapuk Primary"
+     ],
+     "name": "Programme",
+     "type": "category",
+     "values_source_type": "static-list",
+     "id": "9c0f9029-19a5-40d4-92ac-6f67f5ebc8bf",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "programme"
+      ]
+     ],
+     "values_source_config": {
+      "values": [
+       "Balikpapan Primary",
+       "Bandung Primary",
+       "Kebon Jeruk Primary",
+       "Malang Primary",
+       "Pantai Indah Kapuk Primary",
+       "Semarang Primary"
+      ]
+     },
+     "required": true
+    }
+   ]
+  },
+  "172": {
+   "archived": false,
+   "database_id": 3,
+   "collection_id": 17,
+   "database_name": "BBS Prod",
+   "name": "Score by Student - LO",
+   "type": "question",
+   "query_summary": "SQL: select * from {{#169-lo-student}} agc where programme ilike '%primary%' [[AND agc.academic_year IN ({{academic_year}})]] [[AND agc.component IN ({{component}})]] [[AND agc.programme IN ({{programme}})]] [[AND agc.master_level IN ({{level}})]] [[AND agc.subject_name IN ({{subject}})]] [[AND agc.class\u00e2\u20ac\u00a6",
+   "collection_path": "Base Data/LO",
+   "id": 172,
+   "display": "table",
+   "template_tags": {
+    "min_score": {
+     "default": null,
+     "type": "number",
+     "name": "min_score",
+     "id": "0d2154c2-88b0-446c-90ef-ff260e9e22ab",
+     "display-name": "Min Score",
+     "widget-type": null
+    },
+    "max_score": {
+     "default": null,
+     "type": "number",
+     "name": "max_score",
+     "id": "c11a9941-a411-4a21-a89c-006dcf30fc61",
+     "display-name": "Max Score",
+     "widget-type": null
+    },
+    "component": {
+     "id": "e8b68ada-7a00-4792-9440-14ae8af67a76",
+     "type": "text",
+     "name": "component",
+     "display-name": "Component"
+    },
+    "level": {
+     "id": "3efc1edb-0b8c-4b35-92dd-ade0f740230c",
+     "type": "text",
+     "name": "level",
+     "display-name": "Level"
+    },
+    "#169-lo-student": {
+     "display-name": "#169 Lo Student",
+     "type": "card",
+     "name": "#169-lo-student",
+     "id": "87764dfe-a911-4041-82ba-c8019480ca2b",
+     "card-id": 169
+    },
+    "student": {
+     "id": "309f0ee0-4c8a-4a0f-87dd-5fbb3107284d",
+     "type": "text",
+     "name": "student",
+     "display-name": "Student"
+    },
+    "subject": {
+     "id": "5a215e90-2340-4236-83a8-3e58899292bc",
+     "type": "text",
+     "name": "subject",
+     "display-name": "Subject"
+    },
+    "academic_year": {
+     "id": "6decb44b-433a-482a-8788-670700f47fc9",
+     "type": "text",
+     "name": "academic_year",
+     "display-name": "Academic Year"
+    },
+    "programme": {
+     "id": "c41735a3-ee2b-4a7b-8564-1898add228b1",
+     "type": "text",
+     "name": "programme",
+     "display-name": "Programme"
+    },
+    "classroom": {
+     "id": "1cc72c72-042a-411a-abe0-7d8cc04cd4e1",
+     "type": "text",
+     "name": "classroom",
+     "display-name": "Classroom"
+    },
+    "code": {
+     "id": "ea8ca35a-f141-45bc-95c2-870ccdb882e1",
+     "type": "text",
+     "name": "code",
+     "display-name": "Code"
+    },
+    "description": {
+     "id": "59391777-e392-4a29-a161-10780b2f1023",
+     "type": "text",
+     "name": "description",
+     "display-name": "Description"
+    }
+   },
+   "parameters": [
+    {
+     "id": "0d2154c2-88b0-446c-90ef-ff260e9e22ab",
+     "type": "number/=",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "min_score"
+      ]
+     ],
+     "name": "Min Score",
+     "slug": "min_score"
+    },
+    {
+     "id": "c11a9941-a411-4a21-a89c-006dcf30fc61",
+     "type": "number/=",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "max_score"
+      ]
+     ],
+     "name": "Max Score",
+     "slug": "max_score"
+    },
+    {
+     "id": "e8b68ada-7a00-4792-9440-14ae8af67a76",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "component"
+      ]
+     ],
+     "name": "Component",
+     "slug": "component"
+    },
+    {
+     "id": "3efc1edb-0b8c-4b35-92dd-ade0f740230c",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "level"
+      ]
+     ],
+     "name": "Level",
+     "slug": "level"
+    },
+    {
+     "id": "309f0ee0-4c8a-4a0f-87dd-5fbb3107284d",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "student"
+      ]
+     ],
+     "name": "Student",
+     "slug": "student"
+    },
+    {
+     "id": "5a215e90-2340-4236-83a8-3e58899292bc",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "subject"
+      ]
+     ],
+     "name": "Subject",
+     "slug": "subject"
+    },
+    {
+     "id": "6decb44b-433a-482a-8788-670700f47fc9",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "academic_year"
+      ]
+     ],
+     "name": "Academic Year",
+     "slug": "academic_year"
+    },
+    {
+     "id": "c41735a3-ee2b-4a7b-8564-1898add228b1",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "programme"
+      ]
+     ],
+     "name": "Programme",
+     "slug": "programme"
+    },
+    {
+     "id": "1cc72c72-042a-411a-abe0-7d8cc04cd4e1",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "classroom"
+      ]
+     ],
+     "name": "Classroom",
+     "slug": "classroom"
+    },
+    {
+     "id": "ea8ca35a-f141-45bc-95c2-870ccdb882e1",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "code"
+      ]
+     ],
+     "name": "Code",
+     "slug": "code"
+    },
+    {
+     "id": "59391777-e392-4a29-a161-10780b2f1023",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "description"
+      ]
+     ],
+     "name": "Description",
+     "slug": "description"
+    }
+   ]
+  },
+  "174": {
+   "archived": false,
+   "database_id": 3,
+   "collection_id": 17,
+   "database_name": "BBS Prod",
+   "name": "Score by Classroom - LO",
+   "type": "question",
+   "query_summary": "SQL: SELECT *, concat (sc.total_score, ' of ', sc.total_std) as no_of_std FROM {{#171-lo-class}} as sc WHERE sc.programme ILIKE '%primary%' [[AND sc.academic_year IN ({{academic_year}})]] [[AND sc.component IN ({{component}})]] [[AND sc.programme IN ({{programme}})]] [[AND sc.master_level IN ({{level}})]\u00e2\u20ac\u00a6",
+   "collection_path": "Base Data/LO",
+   "id": 174,
+   "display": "table",
+   "template_tags": {
+    "#171-lo-class": {
+     "display-name": "#171 Lo Class",
+     "type": "card",
+     "name": "#171-lo-class",
+     "id": "bbd40349-2ff5-4bdc-a3ee-c2cb4a545f80",
+     "card-id": 171
+    },
+    "component": {
+     "id": "c1023177-6243-47b6-b119-bc8a414671b3",
+     "type": "text",
+     "name": "component",
+     "display-name": "Component"
+    },
+    "level": {
+     "id": "bca1e0c0-6af2-4830-b8fc-d056d3262ac0",
+     "type": "text",
+     "name": "level",
+     "display-name": "Level"
+    },
+    "subject": {
+     "id": "70165f11-1c72-4f8d-add0-89e534546f53",
+     "type": "text",
+     "name": "subject",
+     "display-name": "Subject"
+    },
+    "academic_year": {
+     "id": "ba3fc37b-afc7-4a69-af5a-539d31beb0ef",
+     "type": "text",
+     "name": "academic_year",
+     "display-name": "Academic Year"
+    },
+    "programme": {
+     "id": "7b9ba91e-c25b-49d4-bfd7-655db6a6f7a7",
+     "type": "text",
+     "name": "programme",
+     "display-name": "Programme"
+    },
+    "classroom": {
+     "id": "665ca2d0-15e2-49d6-8c4e-54250f6df2a1",
+     "type": "text",
+     "name": "classroom",
+     "display-name": "Classroom"
+    },
+    "code": {
+     "id": "68b1d5eb-40cb-4c93-bfbc-083b64a0a15f",
+     "type": "text",
+     "name": "code",
+     "display-name": "Code"
+    },
+    "description": {
+     "id": "6681df79-00dd-400c-a731-e9f8c95f13af",
+     "type": "text",
+     "name": "description",
+     "display-name": "Description"
+    }
+   },
+   "parameters": [
+    {
+     "id": "c1023177-6243-47b6-b119-bc8a414671b3",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "component"
+      ]
+     ],
+     "name": "Component",
+     "slug": "component"
+    },
+    {
+     "id": "bca1e0c0-6af2-4830-b8fc-d056d3262ac0",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "level"
+      ]
+     ],
+     "name": "Level",
+     "slug": "level"
+    },
+    {
+     "id": "70165f11-1c72-4f8d-add0-89e534546f53",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "subject"
+      ]
+     ],
+     "name": "Subject",
+     "slug": "subject"
+    },
+    {
+     "id": "ba3fc37b-afc7-4a69-af5a-539d31beb0ef",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "academic_year"
+      ]
+     ],
+     "name": "Academic Year",
+     "slug": "academic_year",
+     "values_query_type": "list",
+     "values_source_type": "card",
+     "values_source_config": {
+      "card_id": 66,
+      "value_field": [
+       "field",
+       "academic_year",
+       {
+        "base-type": "type/Text"
+       }
+      ]
+     }
+    },
+    {
+     "id": "7b9ba91e-c25b-49d4-bfd7-655db6a6f7a7",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "programme"
+      ]
+     ],
+     "name": "Programme",
+     "slug": "programme"
+    },
+    {
+     "id": "665ca2d0-15e2-49d6-8c4e-54250f6df2a1",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "classroom"
+      ]
+     ],
+     "name": "Classroom",
+     "slug": "classroom"
+    },
+    {
+     "id": "68b1d5eb-40cb-4c93-bfbc-083b64a0a15f",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "code"
+      ]
+     ],
+     "name": "Code",
+     "slug": "code"
+    },
+    {
+     "id": "6681df79-00dd-400c-a731-e9f8c95f13af",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "description"
+      ]
+     ],
+     "name": "Description",
+     "slug": "description"
+    }
+   ]
+  },
+  "173": {
+   "archived": false,
+   "database_id": 3,
+   "collection_id": 17,
+   "database_name": "BBS Prod",
+   "name": "Score by Level - LO",
+   "type": "question",
+   "query_summary": "SQL: SELECT *, concat (sl.total_score, ' of ', sl.total_std) as no_of_std FROM {{#170-lo-level}} as sl WHERE sl.programme ILIKE '%primary%' [[AND sl.academic_year = {{academic_year}}]] [[AND sl.component = {{component}}]] [[AND sl.programme = {{programme}}]] [[AND sl.master_level = {{level}}]] [[AND sl.s\u00e2\u20ac\u00a6",
+   "collection_path": "Base Data/LO",
+   "id": 173,
+   "display": "table",
+   "template_tags": {
+    "academic_year": {
+     "id": "9a546f3c-5b8e-4d9a-b603-9d30f55f9fc7",
+     "type": "text",
+     "name": "academic_year",
+     "display-name": "Academic Year"
+    },
+    "programme": {
+     "id": "0d0a321e-c002-4201-861a-ab727681b604",
+     "type": "text",
+     "name": "programme",
+     "display-name": "Programme"
+    },
+    "level": {
+     "id": "59ba79bc-d550-48a2-8c0e-7644d03c5529",
+     "type": "text",
+     "name": "level",
+     "display-name": "Level"
+    },
+    "component": {
+     "id": "84e9e9dd-cf59-40b1-b7a4-19ca8c890427",
+     "type": "text",
+     "name": "component",
+     "display-name": "Component"
+    },
+    "subject": {
+     "id": "4646ef54-949e-4c3d-b075-59f7aa6593e9",
+     "type": "text",
+     "name": "subject",
+     "display-name": "Subject"
+    },
+    "#170-lo-level": {
+     "display-name": "#170 Lo Level",
+     "type": "card",
+     "name": "#170-lo-level",
+     "id": "c20ccd1e-bab7-4ede-af83-29c339e96945",
+     "card-id": 170
+    },
+    "code": {
+     "id": "db6c40e1-cfa4-4d04-be79-fcf7a0aef359",
+     "type": "text",
+     "name": "code",
+     "display-name": "Code"
+    },
+    "description": {
+     "id": "54fc91c1-8028-4c81-bce9-395599c3b217",
+     "type": "text",
+     "name": "description",
+     "display-name": "Description"
+    }
+   },
+   "parameters": [
+    {
+     "id": "9a546f3c-5b8e-4d9a-b603-9d30f55f9fc7",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "academic_year"
+      ]
+     ],
+     "name": "Academic Year",
+     "slug": "academic_year"
+    },
+    {
+     "id": "0d0a321e-c002-4201-861a-ab727681b604",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "programme"
+      ]
+     ],
+     "name": "Programme",
+     "slug": "programme"
+    },
+    {
+     "id": "59ba79bc-d550-48a2-8c0e-7644d03c5529",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "level"
+      ]
+     ],
+     "name": "Level",
+     "slug": "level"
+    },
+    {
+     "id": "84e9e9dd-cf59-40b1-b7a4-19ca8c890427",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "component"
+      ]
+     ],
+     "name": "Component",
+     "slug": "component"
+    },
+    {
+     "id": "4646ef54-949e-4c3d-b075-59f7aa6593e9",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "subject"
+      ]
+     ],
+     "name": "Subject",
+     "slug": "subject"
+    },
+    {
+     "id": "db6c40e1-cfa4-4d04-be79-fcf7a0aef359",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "code"
+      ]
+     ],
+     "name": "Code",
+     "slug": "code"
+    },
+    {
+     "id": "54fc91c1-8028-4c81-bce9-395599c3b217",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "description"
+      ]
+     ],
+     "name": "Description",
+     "slug": "description"
+    }
+   ]
+  },
+  "259": {
+   "archived": false,
+   "source_card_id": 173,
+   "database_id": 3,
+   "collection_id": 16,
+   "database_name": "BBS Prod",
+   "name": "Score by Level - LO - BAR",
+   "type": "question",
+   "query_summary": "Score by Level - LO",
+   "collection_path": "Dashboard/USED",
+   "id": 259,
+   "display": "bar"
+  },
+  "185": {
+   "archived": false,
+   "database_id": 3,
+   "collection_id": 11,
+   "database_name": "BBS Prod",
+   "name": "Primary Awadees",
+   "type": "question",
+   "query_summary": "SQL: select * from view_primary_awardees where reward != 'NONE' and ml_name ilike '%primary%' and std_full_name not ilike '%sample%' [[AND ay_year = {{ay}}]] [[AND pr_name = {{programme}}]] [[AND ml_name = {{level}}]] [[AND cl_name = {{classroom}}]] [[AND lower(std_full_name) like lower(concat('%',{{stud\u00e2\u20ac\u00a6",
+   "collection_path": "Base Data",
+   "id": 185,
+   "display": "table",
+   "template_tags": {
+    "ay": {
+     "id": "f6e177e6-5b46-4bd6-b0c1-048459bc235a",
+     "type": "text",
+     "name": "ay",
+     "display-name": "Ay"
+    },
+    "programme": {
+     "id": "2d30c331-bd39-4bb2-b3ba-8d4142e08e82",
+     "type": "text",
+     "name": "programme",
+     "display-name": "Programme"
+    },
+    "classroom": {
+     "id": "d8750c0a-65c8-49a8-a4d7-620e4cc365c8",
+     "type": "text",
+     "name": "classroom",
+     "display-name": "Classroom"
+    },
+    "student": {
+     "id": "dc615f72-d292-49bc-8074-b5a230329eb6",
+     "type": "text",
+     "name": "student",
+     "display-name": "Student"
+    },
+    "award": {
+     "id": "2b30c1e3-59d1-4e23-88bf-a58131e70959",
+     "type": "text",
+     "name": "award",
+     "display-name": "Award"
+    },
+    "type": {
+     "id": "64ca8e20-8ec2-462f-a0b8-7fd757eeda16",
+     "type": "text",
+     "name": "type",
+     "display-name": "Type"
+    },
+    "level": {
+     "id": "bec70f1f-a1bd-4f72-8047-63bbfc6e8eeb",
+     "type": "text",
+     "name": "level",
+     "display-name": "Level"
+    },
+    "subject": {
+     "id": "685c9851-334d-45da-ac09-05c6ef2aa843",
+     "type": "text",
+     "name": "subject",
+     "display-name": "Subject"
+    }
+   },
+   "parameters": [
+    {
+     "id": "f6e177e6-5b46-4bd6-b0c1-048459bc235a",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "ay"
+      ]
+     ],
+     "name": "Ay",
+     "slug": "ay"
+    },
+    {
+     "id": "2d30c331-bd39-4bb2-b3ba-8d4142e08e82",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "programme"
+      ]
+     ],
+     "name": "Programme",
+     "slug": "programme"
+    },
+    {
+     "id": "d8750c0a-65c8-49a8-a4d7-620e4cc365c8",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "classroom"
+      ]
+     ],
+     "name": "Classroom",
+     "slug": "classroom"
+    },
+    {
+     "id": "dc615f72-d292-49bc-8074-b5a230329eb6",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "student"
+      ]
+     ],
+     "name": "Student",
+     "slug": "student"
+    },
+    {
+     "id": "2b30c1e3-59d1-4e23-88bf-a58131e70959",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "award"
+      ]
+     ],
+     "name": "Award",
+     "slug": "award"
+    },
+    {
+     "id": "64ca8e20-8ec2-462f-a0b8-7fd757eeda16",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "type"
+      ]
+     ],
+     "name": "Type",
+     "slug": "type"
+    },
+    {
+     "id": "bec70f1f-a1bd-4f72-8047-63bbfc6e8eeb",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "level"
+      ]
+     ],
+     "name": "Level",
+     "slug": "level"
+    },
+    {
+     "id": "685c9851-334d-45da-ac09-05c6ef2aa843",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "subject"
+      ]
+     ],
+     "name": "Subject",
+     "slug": "subject"
+    }
+   ]
+  },
+  "291": {
+   "archived": false,
+   "source_card_id": 290,
+   "database_id": 3,
+   "collection_id": 21,
+   "database_name": "BBS Prod",
+   "name": "Q_Break_Down_LO_Award",
+   "type": "question",
+   "query_summary": "Break_Down_LO_Award",
+   "collection_path": "Base Data/DATACHECK",
+   "id": 291,
+   "display": "table"
+  },
+  "293": {
+   "archived": false,
+   "source_card_id": 292,
+   "database_id": 3,
+   "collection_id": 21,
+   "database_name": "BBS Prod",
+   "name": "Q Upper Award Detail",
+   "type": "question",
+   "query_summary": "Upper Award Detail",
+   "collection_path": "Base Data/DATACHECK",
+   "id": 293,
+   "display": "table"
+  },
+  "208": {
+   "archived": false,
+   "source_card_id": 190,
+   "database_id": 3,
+   "collection_id": 11,
+   "database_name": "BBS Prod",
+   "name": "LO Raw Data - Question",
+   "type": "question",
+   "query_summary": "LO Raw Data",
+   "collection_path": "Base Data",
+   "id": 208,
+   "display": "table"
+  },
+  "186": {
+   "archived": false,
+   "database_id": 3,
+   "collection_id": 11,
+   "database_name": "BBS Prod",
+   "name": "Ebadge Mark",
+   "type": "question",
+   "query_summary": "SQL: select * from view_ebadge_summary where year = {{year}} and std_fname not ilike '%sample%' [[and stf_programme = {{programme}}]] [[and std_level = {{level}}]] [[and s_term = {{term}}]] [[and s_ms = {{master_subject}}]] [[and m_status = {{status}}]] [[and std_class = {{classroom}}]] [[and e_char = {{\u00e2\u20ac\u00a6",
+   "collection_path": "Base Data",
+   "id": 186,
+   "display": "table",
+   "template_tags": {
+    "year": {
+     "default": [
+      "2024/2025"
+     ],
+     "type": "text",
+     "name": "year",
+     "id": "1139f760-c96b-45d5-b916-e1ca9e248039",
+     "display-name": "Year",
+     "required": true
+    },
+    "programme": {
+     "default": [
+      "Pantai Indah Kapuk Primary"
+     ],
+     "type": "text",
+     "name": "programme",
+     "id": "59f6cb3a-610c-48e4-8c4d-0b8f0a75649b",
+     "display-name": "Programme",
+     "required": true
+    },
+    "level": {
+     "default": [
+      "Primary 1"
+     ],
+     "type": "text",
+     "name": "level",
+     "id": "ba2bf2f5-0982-40f8-82cc-a8d20dde742a",
+     "display-name": "Level",
+     "required": true
+    },
+    "term": {
+     "default": null,
+     "type": "number",
+     "name": "term",
+     "id": "7a0abe4c-dc5a-4b28-b6f3-c541fa03ca11",
+     "display-name": "Term",
+     "widget-type": null
+    },
+    "master_subject": {
+     "id": "adf45e66-0a1d-4d53-b966-1f9ae6a73672",
+     "type": "text",
+     "name": "master_subject",
+     "display-name": "Master Subject"
+    },
+    "status": {
+     "display-name": "Status",
+     "type": "text",
+     "name": "status",
+     "id": "197769b7-be04-4534-abc0-72ff0e131d7f",
+     "default": [
+      "NULL"
+     ]
+    },
+    "classroom": {
+     "id": "d6f65122-c044-4de0-9822-9f16837c7af2",
+     "type": "text",
+     "name": "classroom",
+     "display-name": "Classroom"
+    },
+    "char": {
+     "id": "19251f97-6631-4b4d-add5-19e3d0e43d28",
+     "type": "text",
+     "name": "char",
+     "display-name": "Char"
+    }
+   },
+   "parameters": [
+    {
+     "slug": "year",
+     "values_query_type": "list",
+     "default": [
+      "2024/2025"
+     ],
+     "name": "Year",
+     "type": "category",
+     "values_source_type": "static-list",
+     "id": "1139f760-c96b-45d5-b916-e1ca9e248039",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "year"
+      ]
+     ],
+     "values_source_config": {
+      "values": [
+       [
+        "2024/2025"
+       ],
+       [
+        "2023/2024"
+       ]
+      ]
+     },
+     "required": true
+    },
+    {
+     "slug": "programme",
+     "values_query_type": "list",
+     "default": [
+      "Pantai Indah Kapuk Primary"
+     ],
+     "name": "Programme",
+     "type": "category",
+     "values_source_type": "card",
+     "id": "59f6cb3a-610c-48e4-8c4d-0b8f0a75649b",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "programme"
+      ]
+     ],
+     "values_source_config": {
+      "card_id": 186,
+      "value_field": [
+       "field",
+       "stf_programme",
+       {
+        "base-type": "type/Text"
+       }
+      ]
+     },
+     "required": true
+    },
+    {
+     "slug": "level",
+     "values_query_type": "list",
+     "default": [
+      "Primary 1"
+     ],
+     "name": "Level",
+     "type": "category",
+     "values_source_type": "static-list",
+     "id": "ba2bf2f5-0982-40f8-82cc-a8d20dde742a",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "level"
+      ]
+     ],
+     "values_source_config": {
+      "values": [
+       "Primary 1",
+       "Primary 2",
+       "Primary 3",
+       "Primary 4",
+       "Primary 5",
+       "Primary 6"
+      ]
+     },
+     "required": true
+    },
+    {
+     "id": "7a0abe4c-dc5a-4b28-b6f3-c541fa03ca11",
+     "type": "number/=",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "term"
+      ]
+     ],
+     "name": "Term",
+     "slug": "term"
+    },
+    {
+     "id": "adf45e66-0a1d-4d53-b966-1f9ae6a73672",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "master_subject"
+      ]
+     ],
+     "name": "Master Subject",
+     "slug": "master_subject"
+    },
+    {
+     "slug": "status",
+     "values_query_type": "list",
+     "default": [
+      "NULL"
+     ],
+     "name": "Status",
+     "type": "category",
+     "values_source_type": "static-list",
+     "id": "197769b7-be04-4534-abc0-72ff0e131d7f",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "status"
+      ]
+     ],
+     "values_source_config": {
+      "values": [
+       [
+        "DONE"
+       ],
+       [
+        "PROGRESS"
+       ],
+       [
+        "NULL"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "d6f65122-c044-4de0-9822-9f16837c7af2",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "classroom"
+      ]
+     ],
+     "name": "Classroom",
+     "slug": "classroom"
+    },
+    {
+     "id": "19251f97-6631-4b4d-add5-19e3d0e43d28",
+     "type": "category",
+     "target": [
+      "variable",
+      [
+       "template-tag",
+       "char"
+      ]
+     ],
+     "name": "Char",
+     "slug": "char"
+    }
+   ]
+  },
+  "218": {
+   "archived": false,
+   "source_card_id": 217,
+   "database_id": 3,
+   "collection_id": 11,
+   "database_name": "BBS Prod",
+   "name": "ebadges - Question",
+   "type": "question",
+   "query_summary": "ebadges, Sorted by ay_year descending, stf_programme ascending, std_level ascending, std_class descending, std_fname ascending, and e_cid ascending",
+   "collection_path": "Base Data",
+   "id": 218,
+   "display": "table"
+  },
+  "189": {
+   "archived": false,
+   "source_card_id": 188,
+   "database_id": 3,
+   "collection_id": 11,
+   "database_name": "BBS Prod",
+   "name": "Leaps Mark - Data List",
+   "type": "question",
+   "query_summary": "Leaps Mark",
+   "collection_path": "Base Data",
+   "id": 189,
+   "display": "table"
+  },
+  "251": {
+   "archived": false,
+   "source_card_id": 249,
+   "database_id": 3,
+   "collection_id": 11,
+   "database_name": "BBS Prod",
+   "name": "CCA Mark - All:Q",
+   "type": "question",
+   "query_summary": "CCA Mark - All",
+   "collection_path": "Base Data",
+   "id": 251,
+   "display": "table"
+  },
+  "252": {
+   "archived": false,
+   "source_card_id": 248,
+   "database_id": 3,
+   "collection_id": 11,
+   "database_name": "BBS Prod",
+   "name": "CCA Coordinator Unmark",
+   "type": "question",
+   "query_summary": "CCA Coordinator Unmark",
+   "collection_path": "Base Data",
+   "id": 252,
+   "display": "table"
+  },
+  "265": {
+   "archived": false,
+   "source_card_id": 264,
+   "database_id": 3,
+   "collection_id": 20,
+   "database_name": "BBS Prod",
+   "name": "Number of Student Classroom, Count",
+   "type": "question",
+   "query_summary": "Student Classroom, Count, Grouped by academic_year_id and campus and level and case",
+   "collection_path": "Base Data/AIS",
+   "id": 265,
+   "display": "table"
+  },
+  "269": {
+   "archived": false,
+   "source_card_id": 268,
+   "database_id": 3,
+   "collection_id": 20,
+   "database_name": "BBS Prod",
+   "name": "Student Active Current AY - BAR",
+   "type": "question",
+   "query_summary": "Student Active Current AY, Sum of Count, Grouped by year and programme and level",
+   "collection_path": "Base Data/AIS",
+   "id": 269,
+   "display": "bar"
+  },
+  "270": {
+   "archived": false,
+   "source_card_id": 268,
+   "database_id": 3,
+   "collection_id": 20,
+   "database_name": "BBS Prod",
+   "name": "Student Active Current AY - TABLE PROGRAMME",
+   "type": "question",
+   "query_summary": "Student Active Current AY, Sum of Count, Grouped by year and programme",
+   "collection_path": "Base Data/AIS",
+   "id": 270,
+   "display": "table"
+  },
+  "268": {
+   "archived": false,
+   "source_card_id": 267,
+   "database_id": 3,
+   "collection_id": 20,
+   "database_name": "BBS Prod",
+   "name": "Student Active Current AY",
+   "type": "question",
+   "query_summary": "Filtered by year is 2025/2026",
+   "collection_path": "Base Data/AIS",
+   "id": 268,
+   "display": "table"
+  },
+  "267": {
+   "archived": false,
+   "source_card_id": 266,
+   "database_id": 3,
+   "collection_id": 20,
+   "database_name": "BBS Prod",
+   "name": "Student Active Primary",
+   "type": "question",
+   "query_summary": "Student Data, Filtered by programme contains primary, class_status is CURRENT, classroom is not Primary, classroom is not Alumni, classroom is not Discontinued, classroom is not Withdraw, programme does not contain TEST, classroom is not Primary School, classroom is not Soccer Training, status is ACTIVE, programme is not Trial 1 Primary, and student_id does not contain -, Sorted by ay descending, programme ascending, level ascending, full_name ascending, and classroom ascending",
+   "collection_path": "Base Data/AIS",
+   "id": 267,
+   "display": "table"
+  },
+  "275": {
+   "archived": false,
+   "source_card_id": 273,
+   "database_id": 3,
+   "collection_id": 13,
+   "database_name": "BBS Prod",
+   "name": "Grade Student (Q)",
+   "type": "question",
+   "query_summary": "Grade Student",
+   "collection_path": "Dashboard",
+   "id": 275,
+   "display": "table"
+  },
+  "278": {
+   "archived": false,
+   "table_id": 733,
+   "database_id": 2,
+   "collection_id": 11,
+   "database_name": "BBS Analytics",
+   "name": "Progress Award Level Primary",
+   "type": "question",
+   "query_summary": "View Progress Award Level, Filtered by Programme contains primary and Level is 4 selections",
+   "collection_path": "Base Data",
+   "id": 278,
+   "display": "table"
+  },
+  "280": {
+   "archived": false,
+   "table_id": 734,
+   "database_id": 2,
+   "collection_id": 11,
+   "database_name": "BBS Analytics",
+   "name": "Progress Award Classroom Primary",
+   "type": "question",
+   "query_summary": "View Progress Award Classroom, Filtered by Programme contains primary, Level is 4 selections, and Classroom is Primary 6 Attentiveness",
+   "collection_path": "Base Data",
+   "id": 280,
+   "display": "table"
+  },
+  "282": {
+   "archived": false,
+   "source_card_id": 281,
+   "database_id": 2,
+   "collection_id": 21,
+   "database_name": "BBS Analytics",
+   "name": "Q_FTP_SCORE_1",
+   "type": "question",
+   "query_summary": "FTP_SCORE_1",
+   "collection_path": "Base Data/DATACHECK",
+   "id": 282,
+   "display": "table"
+  },
+  "284": {
+   "archived": false,
+   "source_card_id": 283,
+   "database_id": 2,
+   "collection_id": 21,
+   "database_name": "BBS Analytics",
+   "name": "Q_FTP_SCORE_2",
+   "type": "question",
+   "query_summary": "FTP_SCORE_2",
+   "collection_path": "Base Data/DATACHECK",
+   "id": 284,
+   "display": "table"
+  },
+  "286": {
+   "archived": false,
+   "source_card_id": 285,
+   "database_id": 2,
+   "collection_id": 21,
+   "database_name": "BBS Analytics",
+   "name": "Q_FTP_SCORE_3",
+   "type": "question",
+   "query_summary": "FTP_SCORE_3",
+   "collection_path": "Base Data/DATACHECK",
+   "id": 286,
+   "display": "table"
+  },
+  "289": {
+   "archived": false,
+   "source_card_id": 288,
+   "database_id": 2,
+   "collection_id": 21,
+   "database_name": "BBS Analytics",
+   "name": "Q_FTP_SCORE_EVAL",
+   "type": "question",
+   "query_summary": "FTP_SCORE_EVAL",
+   "collection_path": "Base Data/DATACHECK",
+   "id": 289,
+   "display": "table"
+  }
+ }
+}

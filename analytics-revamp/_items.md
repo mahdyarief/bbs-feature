@@ -1,0 +1,65 @@
+### type 1 (18 item)
+- `2` — Student Performance Summary (By Subject)
+- `3` — Level Performance Summary VS 3-Years Average (By Subject)
+- `5` — Component Comparison
+- `7` — Component Average VS BBS Benchmark Last 3-Years (Percentile Quartiles)
+- `9` — Student Grade Summary P1 - P2 (By Subject)
+- `10` — Student Grade Summary P3 - P6 (By Subject)
+- `12` — Component Score Tracking 5-Years
+- `13` — Cohort Tracking (By Subject)
+- `18` — Student Performance Summary (By Weighted Average)
+- `19` — Level Performance Summary VS 3-Years Average (By Weighted Average)
+- `20` — Cohort Tracking (By Weighted Average)
+- `21` — Weighted Average VS BBS Benchmark Last 3-Years (Percentile Quartiles)
+- `22` — Weighted Score Tracking 5-Years
+- `23` — Weighted Comparison
+- `26` — Student Performance Summary (Lower Grade) - LO
+- `27` — Student Primary Awardees
+- `28` — E Badges Student Result
+- `41` — Progress Award
+
+### type 2 (23 item)
+- `2` — Student Performance Summary (By Subject)
+- `3` — Level Performance Summary VS 3-Years Average (By Subject)
+- `5` — Component Comparison
+- `7` — Component Average VS BBS Benchmark Last 3-Years (Percentile Quartiles)
+- `9` — Student Grade Summary P1 - P2 (By Subject)
+- `10` — Student Grade Summary P3 - P6 (By Subject)
+- `12` — Component Score Tracking 5-Years
+- `13` — Cohort Tracking (By Subject)
+- `18` — Student Performance Summary (By Weighted Average)
+- `19` — Level Performance Summary VS 3-Years Average (By Weighted Average)
+- `20` — Cohort Tracking (By Weighted Average)
+- `21` — Weighted Average Analysis (Percentile Quartiles)
+- `22` — Weighted Score Tracking 5-Years
+- `23` — Weighted Comparison
+- `26` — Student Performance Summary (Lower Grade) - LO
+- `27` — Student Primary Awardees
+- `28` — E Badges Student Result
+- `29` — Student Leaps
+- `32` — Co Curricular Activities Grade
+- `37` — Student Number
+- `40` — Grade Monitoring
+- `41` — Weighted Average Comparison
+- `42` — Student FTP Score
+
+### type 3 (19 item)
+- `2` — Student Performance Summary (By Subject)
+- `3` — Level Performance Summary VS 3-Years Average (By Subject)
+- `5` — Component Comparison
+- `7` — Component Average VS BBS Benchmark Last 3-Years (Percentile Quartiles)
+- `9` — Student Grade Summary P1 - P2 (By Subject)
+- `10` — Student Grade Summary P3 - P6 (By Subject)
+- `12` — Component Score Tracking 5-Years
+- `13` — Cohort Tracking (By Subject)
+- `18` — Student Performance Summary (By Weighted Average)
+- `19` — Level Performance Summary VS 3-Years Average (By Weighted Average)
+- `20` — Cohort Tracking (By Weighted Average)
+- `21` — Weighted Average Analysis (Percentile Quartiles)
+- `22` — Weighted Score Tracking 5-Years
+- `23` — Weighted Comparison
+- `26` — Student Performance Summary (Lower Grade) - LO
+- `27` — Student Primary Awardees
+- `28` — E Badges Student Result
+- `33` — Co Curricular Activities Grade
+- `40` — Grade Monitoring

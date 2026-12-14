@@ -1,0 +1,7 @@
+# Metabase OAuth artifacts — contain refresh_token / auth code. NEVER commit.
+_mcp_token.json
+_mcp_code.json
+_mcp_auth.json
+_mcp_session.txt
+_tools.sse
+__pycache__/
